@@ -963,7 +963,7 @@ function insCard(c) {
     + (c.roadmapAlignment && c.roadmapAlignment !== '无' ? '<div class="rdmap-row"><span class="rdmap">' + esc(c.roadmapAlignment) + '</span></div>' : '')
     + parseBlocks(c.why)
     + (c.productImplication ? parseBlocks(c.productImplication) : '')
-    + '<div class="det">' + noteListHtml + '</div>'
+    + '<div class="det" onclick="event.stopPropagation()">' + noteListHtml + '</div>'
     + '</div>';
 }
 
