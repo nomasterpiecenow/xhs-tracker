@@ -1,6 +1,6 @@
 {
-  "keyword": "功能热点 34 + 场景灵感 0",
-  "lastCrawledAt": "2026-12-05 09:00:03",
+  "keyword": "功能热点 31 + 场景灵感 0",
+  "lastCrawledAt": "2026-12-06 09:00:44",
   "notes": {
     "6a671b4c000000000301d591": {
       "noteId": "6a671b4c000000000301d591",
@@ -28716,7 +28716,9 @@
       "_sentiment": "neu",
       "_pains": [],
       "_sig": "7377517ef272",
-      "eventId": null
+      "eventId": "其他__高铁逃票",
+      "_eventId": "其他__高铁逃票",
+      "eventTitle": "高铁逃票"
     },
     "douyin:7687448981589557361": {
       "noteId": "douyin:7687448981589557361",
@@ -91017,7 +91019,7 @@
       "firstSeen": "2026-11-05 09:00:03",
       "lastSeen": "2026-11-21 09:00:05",
       "crawlCount": 16,
-      "dupCount": 5,
+      "dupCount": 6,
       "sources": [
         {
           "platform": "xhs",
@@ -91043,6 +91045,11 @@
           "platform": "xhs",
           "author": "奶茶奶茶",
           "noteId": "6b00127f000000002b039ca6"
+        },
+        {
+          "platform": "xhs",
+          "author": "奶茶奶茶",
+          "noteId": "6b0c18fc0000000026012f03"
         }
       ],
       "_relevant": true,
@@ -92832,8 +92839,8 @@
       "collectedCount": "1w+",
       "commentsCount": "34",
       "sharedCount": "494",
-      "totalScore": 7.99,
-      "relevanceScore": 4.49,
+      "totalScore": 13.08,
+      "relevanceScore": 9.58,
       "popularityScore": 2.5,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -92845,8 +92852,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-08 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 33,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 34,
       "dupCount": 1,
       "sources": [
         {
@@ -94792,8 +94799,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-09 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 40,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 42,
       "dupCount": 1,
       "sources": [
         {
@@ -94979,8 +94986,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-09 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 10,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 11,
       "dupCount": 1,
       "sources": [
         {
@@ -96602,8 +96609,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 28,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 29,
       "dupCount": 1,
       "sources": [
         {
@@ -96790,8 +96797,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 19,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 20,
       "dupCount": 1,
       "sources": [
         {
@@ -96979,8 +96986,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 19,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 20,
       "dupCount": 1,
       "sources": [
         {
@@ -97025,8 +97032,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -97165,8 +97172,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -97211,8 +97218,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -97257,8 +97264,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-10 15:02:19",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -97302,8 +97309,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 19,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 20,
       "dupCount": 1,
       "sources": [
         {
@@ -97383,8 +97390,8 @@
       "collectedCount": "315",
       "commentsCount": "238",
       "sharedCount": "127",
-      "totalScore": 6.96,
-      "relevanceScore": 3.96,
+      "totalScore": 6.89,
+      "relevanceScore": 3.89,
       "popularityScore": 2.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -97395,8 +97402,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 29,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 30,
       "dupCount": 1,
       "sources": [
         {
@@ -98091,8 +98098,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -98137,8 +98144,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -98184,8 +98191,8 @@
         "退改签报销"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -98232,8 +98239,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-11 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -98492,24 +98499,24 @@
     },
     "6af41a0e0000000023011afe": {
       "noteId": "6af41a0e0000000023011afe",
-      "platform": "douyin",
+      "platform": "xhs",
       "title": "高铁上外国人抽烟，罚单呢？ #媒体人精选计划 #外国人高铁车厢抽烟引质疑",
       "desc": "高铁上外国人抽烟，罚单呢？ #媒体人精选计划 #外国人高铁车厢抽烟引质疑",
       "authorNickname": "评论员刘雪松",
-      "authorId": "2933120709700776",
-      "authorFans": "955w+",
-      "createTime": "2026-11-11 13:06:39",
-      "noteLink": "https://www.iesdouyin.com/share/video/7706775923102887515",
-      "authorLink": "https://www.douyin.com/user/2933120709700776",
-      "interactiveCount": "3w+",
-      "likedCount": "2w+",
-      "collectedCount": "877",
-      "commentsCount": "5000+",
-      "sharedCount": "1387",
-      "totalScore": 10.5,
-      "relevanceScore": 9.0,
-      "popularityScore": 1.0,
-      "recencyScore": 0.5,
+      "authorId": "649a3eec000000000b01438b",
+      "authorFans": "1w+",
+      "createTime": "2026-11-11 15:32:30",
+      "noteLink": "https://www.xiaohongshu.com/explore/6af41a0e0000000023011afe",
+      "authorLink": "https://www.xiaohongshu.com/user/profile/649a3eec000000000b01438b",
+      "interactiveCount": "2w+",
+      "likedCount": "1w+",
+      "collectedCount": "467",
+      "commentsCount": "1679",
+      "sharedCount": "284",
+      "totalScore": 13.1,
+      "relevanceScore": 9.6,
+      "popularityScore": 2.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "高铁"
       ],
@@ -98517,8 +98524,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 2,
       "sources": [
         {
@@ -98574,8 +98581,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 37,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 38,
       "dupCount": 2,
       "sources": [
         {
@@ -99235,8 +99242,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 17,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 18,
       "dupCount": 1,
       "sources": [
         {
@@ -99285,8 +99292,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 26,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 27,
       "dupCount": 1,
       "sources": [
         {
@@ -99332,8 +99339,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -99480,8 +99487,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 3,
       "sources": [
         {
@@ -99688,8 +99695,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-12 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 17,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 18,
       "dupCount": 1,
       "sources": [
         {
@@ -99770,8 +99777,8 @@
       "collectedCount": "110",
       "commentsCount": "482",
       "sharedCount": "159",
-      "totalScore": 12.79,
-      "relevanceScore": 9.79,
+      "totalScore": 12.94,
+      "relevanceScore": 9.94,
       "popularityScore": 2.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -99784,8 +99791,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 44,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 46,
       "dupCount": 1,
       "sources": [
         {
@@ -100010,7 +100017,7 @@
       "interactiveCount": "5000+",
       "likedCount": "5000+",
       "collectedCount": "850",
-      "commentsCount": "2337",
+      "commentsCount": "2338",
       "sharedCount": "3692",
       "totalScore": 7.07,
       "relevanceScore": 4.57,
@@ -100024,8 +100031,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 24,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 25,
       "dupCount": 1,
       "sources": [
         {
@@ -100443,8 +100450,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -100629,8 +100636,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 22,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 23,
       "dupCount": 1,
       "sources": [
         {
@@ -100681,8 +100688,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 39,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 41,
       "dupCount": 1,
       "sources": [
         {
@@ -100732,8 +100739,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 25,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 26,
       "dupCount": 1,
       "sources": [
         {
@@ -100782,8 +100789,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -100832,8 +100839,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -100883,8 +100890,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 20,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 21,
       "dupCount": 1,
       "sources": [
         {
@@ -100933,8 +100940,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -100983,8 +100990,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -101033,8 +101040,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 20,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 21,
       "dupCount": 1,
       "sources": [
         {
@@ -101083,8 +101090,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 20,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 21,
       "dupCount": 1,
       "sources": [
         {
@@ -101383,8 +101390,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 17,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 18,
       "dupCount": 1,
       "sources": [
         {
@@ -101532,8 +101539,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-13 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 16,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 17,
       "dupCount": 1,
       "sources": [
         {
@@ -101903,8 +101910,8 @@
       "collectedCount": "91",
       "commentsCount": "74",
       "sharedCount": "234",
-      "totalScore": 11.76,
-      "relevanceScore": 9.76,
+      "totalScore": 11.69,
+      "relevanceScore": 9.69,
       "popularityScore": 1.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -101916,8 +101923,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 30,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 31,
       "dupCount": 1,
       "sources": [
         {
@@ -102049,7 +102056,7 @@
       "authorLink": "https://www.douyin.com/user/60474836346",
       "interactiveCount": "22w+",
       "likedCount": "18w+",
-      "collectedCount": "3283",
+      "collectedCount": "3290",
       "commentsCount": "1w+",
       "sharedCount": "1w+",
       "totalScore": 11.5,
@@ -102066,8 +102073,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 30,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 32,
       "dupCount": 1,
       "sources": [
         {
@@ -102241,9 +102248,9 @@
       "authorLink": "https://www.douyin.com/user/97175128004",
       "interactiveCount": "3w+",
       "likedCount": "1w+",
-      "collectedCount": "529",
+      "collectedCount": "528",
       "commentsCount": "1w+",
-      "sharedCount": "2023",
+      "sharedCount": "2025",
       "totalScore": 10.5,
       "relevanceScore": 9.0,
       "popularityScore": 1.0,
@@ -102257,8 +102264,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 23,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -102309,8 +102316,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 19,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 20,
       "dupCount": 1,
       "sources": [
         {
@@ -102361,8 +102368,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 23,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -102409,8 +102416,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -102460,8 +102467,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -102511,8 +102518,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 18,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 19,
       "dupCount": 1,
       "sources": [
         {
@@ -102562,8 +102569,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-14 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 15,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 16,
       "dupCount": 1,
       "sources": [
         {
@@ -102856,8 +102863,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 15,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 16,
       "dupCount": 1,
       "sources": [
         {
@@ -102950,8 +102957,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 15,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 16,
       "dupCount": 1,
       "sources": [
         {
@@ -103420,8 +103427,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 27,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 29,
       "dupCount": 1,
       "sources": [
         {
@@ -103539,19 +103546,19 @@
       "desc": "乘坐大兴安岭慢火车，下车后心里五味杂陈",
       "authorNickname": "果师傅旅行记录",
       "authorId": "2252235068945887",
-      "authorFans": "95w+",
+      "authorFans": "96w+",
       "createTime": "2026-11-14 17:01:46",
       "noteLink": "https://www.iesdouyin.com/share/video/7707849172984418469",
       "authorLink": "https://www.douyin.com/user/2252235068945887",
-      "interactiveCount": "11w+",
-      "likedCount": "8w+",
-      "collectedCount": "5000+",
+      "interactiveCount": "13w+",
+      "likedCount": "10w+",
+      "collectedCount": "1w+",
       "commentsCount": "5000+",
       "sharedCount": "1w+",
       "totalScore": 6.1,
       "relevanceScore": 3.6,
-      "popularityScore": 1.5,
-      "recencyScore": 1.0,
+      "popularityScore": 2.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -103560,8 +103567,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-11-28 09:00:02",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -103651,8 +103658,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -103697,8 +103704,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 10,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 11,
       "dupCount": 1,
       "sources": [
         {
@@ -103743,8 +103750,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -103789,8 +103796,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -103837,8 +103844,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 19,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 20,
       "dupCount": 1,
       "sources": [
         {
@@ -103887,8 +103894,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -103935,8 +103942,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-15 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 17,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 18,
       "dupCount": 1,
       "sources": [
         {
@@ -104176,8 +104183,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -104221,8 +104228,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -104255,10 +104262,10 @@
       "collectedCount": "450",
       "commentsCount": "132",
       "sharedCount": "838",
-      "totalScore": 6.44,
-      "relevanceScore": 3.94,
+      "totalScore": 5.92,
+      "relevanceScore": 3.92,
       "popularityScore": 1.0,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "火车"
       ],
@@ -104266,8 +104273,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-11-29 09:00:02",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -104356,8 +104363,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -104401,8 +104408,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -104720,8 +104727,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 14,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 15,
       "dupCount": 1,
       "sources": [
         {
@@ -104986,8 +104993,8 @@
       "collectedCount": "15",
       "commentsCount": "86",
       "sharedCount": "46",
-      "totalScore": 11.83,
-      "relevanceScore": 9.83,
+      "totalScore": 11.65,
+      "relevanceScore": 9.65,
       "popularityScore": 1.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -105000,8 +105007,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 24,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 25,
       "dupCount": 1,
       "sources": [
         {
@@ -105323,8 +105330,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -105372,8 +105379,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -105696,8 +105703,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -105746,8 +105753,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -105895,8 +105902,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-17 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 22,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -106040,8 +106047,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -106087,8 +106094,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -106314,8 +106321,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -106405,8 +106412,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -106635,8 +106642,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -106777,8 +106784,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 13,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 14,
       "dupCount": 1,
       "sources": [
         {
@@ -106826,8 +106833,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -106873,8 +106880,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-11-18 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -106923,8 +106930,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 24,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 26,
       "dupCount": 1,
       "sources": [
         {
@@ -106971,8 +106978,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -107061,8 +107068,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107154,8 +107161,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 12,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 13,
       "dupCount": 1,
       "sources": [
         {
@@ -107386,8 +107393,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 17,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 18,
       "dupCount": 1,
       "sources": [
         {
@@ -107432,8 +107439,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107708,8 +107715,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107754,8 +107761,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107798,8 +107805,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107942,8 +107949,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -107991,8 +107998,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108038,8 +108045,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 22,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -108086,8 +108093,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108135,8 +108142,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108184,8 +108191,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-19 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108323,8 +108330,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108413,8 +108420,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108503,8 +108510,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -108684,8 +108691,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 10,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 11,
       "dupCount": 1,
       "sources": [
         {
@@ -108730,8 +108737,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 10,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 11,
       "dupCount": 1,
       "sources": [
         {
@@ -108869,8 +108876,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-20 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 11,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -109045,10 +109052,10 @@
       "collectedCount": "3134",
       "commentsCount": "279",
       "sharedCount": "340",
-      "totalScore": 6.4,
-      "relevanceScore": 2.4,
+      "totalScore": 7.32,
+      "relevanceScore": 3.82,
       "popularityScore": 2.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "高铁",
         "高铁换乘"
@@ -109057,8 +109064,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 15,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 16,
       "dupCount": 1,
       "sources": [
         {
@@ -109149,8 +109156,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 10,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 11,
       "dupCount": 1,
       "sources": [
         {
@@ -109275,10 +109282,10 @@
       "collectedCount": "3717",
       "commentsCount": "1216",
       "sharedCount": "3563",
-      "totalScore": 6.6,
+      "totalScore": 6.1,
       "relevanceScore": 3.6,
       "popularityScore": 2.0,
-      "recencyScore": 1.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "高铁"
@@ -109287,8 +109294,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109367,10 +109374,10 @@
       "collectedCount": "254",
       "commentsCount": "160",
       "sharedCount": "77",
-      "totalScore": 1.5,
-      "relevanceScore": 0.0,
+      "totalScore": 10.0,
+      "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 1.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "12306",
@@ -109384,8 +109391,8 @@
         "退改签报销"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 23,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -109419,10 +109426,10 @@
       "collectedCount": "239",
       "commentsCount": "378",
       "sharedCount": "3174",
-      "totalScore": 10.5,
+      "totalScore": 10.0,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 1.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "12306"
@@ -109432,8 +109439,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -109479,8 +109486,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-21 09:00:05",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109624,8 +109631,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109718,8 +109725,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109888,10 +109895,10 @@
       "collectedCount": "1572",
       "commentsCount": "2685",
       "sharedCount": "4008",
-      "totalScore": 7.89,
+      "totalScore": 7.39,
       "relevanceScore": 3.89,
       "popularityScore": 2.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "高铁"
       ],
@@ -109899,8 +109906,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109944,8 +109951,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -109978,10 +109985,10 @@
       "collectedCount": "2896",
       "commentsCount": "3725",
       "sharedCount": "5000+",
-      "totalScore": 7.8,
+      "totalScore": 7.3,
       "relevanceScore": 3.8,
       "popularityScore": 2.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "高铁"
       ],
@@ -109989,8 +109996,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -110034,8 +110041,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -110170,8 +110177,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -110217,8 +110224,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 2,
       "sources": [
         {
@@ -110313,8 +110320,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 10,
       "dupCount": 1,
       "sources": [
         {
@@ -110525,15 +110532,15 @@
       "createTime": "2026-11-19 16:31:50",
       "noteLink": "https://www.xiaohongshu.com/explore/6afe9dbb000000002a02e8b0",
       "authorLink": "https://www.xiaohongshu.com/user/profile/5e95ce52000000000100540a",
-      "interactiveCount": "2341",
-      "likedCount": "1964",
-      "collectedCount": "285",
+      "interactiveCount": "2363",
+      "likedCount": "1979",
+      "collectedCount": "292",
       "commentsCount": "92",
       "sharedCount": "79",
-      "totalScore": 7.44,
+      "totalScore": 6.94,
       "relevanceScore": 4.94,
       "popularityScore": 1.0,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "火车宠物"
       ],
@@ -110541,8 +110548,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -110623,10 +110630,10 @@
       "collectedCount": "55",
       "commentsCount": "227",
       "sharedCount": "77",
-      "totalScore": 7.14,
+      "totalScore": 6.64,
       "relevanceScore": 4.64,
       "popularityScore": 1.0,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "列车停运"
       ],
@@ -110634,8 +110641,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -110668,10 +110675,10 @@
       "collectedCount": "111",
       "commentsCount": "791",
       "sharedCount": "181",
-      "totalScore": 4.9,
+      "totalScore": 4.4,
       "relevanceScore": 2.4,
       "popularityScore": 1.0,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "matchedKeywords": [
         "火车中转"
       ],
@@ -110679,8 +110686,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -110728,8 +110735,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -110774,8 +110781,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -110915,8 +110922,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 2,
       "sources": [
         {
@@ -110952,10 +110959,10 @@
       "collectedCount": "2w+",
       "commentsCount": "1104",
       "sharedCount": "1w+",
-      "totalScore": 6.6,
+      "totalScore": 6.1,
       "relevanceScore": 3.6,
       "popularityScore": 2.0,
-      "recencyScore": 1.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "高铁"
@@ -110964,8 +110971,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111011,8 +111018,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111057,8 +111064,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111329,8 +111336,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111422,8 +111429,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111470,8 +111477,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111518,8 +111525,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111565,8 +111572,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111599,10 +111606,10 @@
       "collectedCount": "239",
       "commentsCount": "620",
       "sharedCount": "35",
-      "totalScore": 10.5,
+      "totalScore": 10.0,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 1.0,
+      "recencyScore": 0.5,
       "isPromotion": false,
       "matchedKeywords": [
         "车厢",
@@ -111612,8 +111619,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-24 09:00:02",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -111660,8 +111667,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111703,8 +111710,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -111746,8 +111753,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 8,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 9,
       "dupCount": 1,
       "sources": [
         {
@@ -112285,8 +112292,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-03 19:42:48",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -112476,8 +112483,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -112569,8 +112576,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -112667,8 +112674,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -112715,8 +112722,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -112764,8 +112771,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-25 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -112994,8 +113001,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -113039,8 +113046,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -113209,15 +113216,15 @@
       "createTime": "2026-11-23 16:07:42",
       "noteLink": "https://www.xiaohongshu.com/explore/6b03f44e000000002a0107fd",
       "authorLink": "https://www.xiaohongshu.com/user/profile/6aefcfca000000000e03f401",
-      "interactiveCount": "2910",
-      "likedCount": "1526",
-      "collectedCount": "1379",
+      "interactiveCount": "3352",
+      "likedCount": "1745",
+      "collectedCount": "1602",
       "commentsCount": "5",
-      "sharedCount": "9",
-      "totalScore": 6.87,
-      "relevanceScore": 3.87,
+      "sharedCount": "10",
+      "totalScore": 6.36,
+      "relevanceScore": 3.86,
       "popularityScore": 1.0,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "matchedKeywords": [
         "高铁"
       ],
@@ -113225,8 +113232,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-11-29 09:00:02",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -113406,8 +113413,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -113449,8 +113456,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -113492,8 +113499,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -113539,8 +113546,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 21,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 24,
       "dupCount": 1,
       "sources": [
         {
@@ -113587,8 +113594,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113679,8 +113686,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113773,8 +113780,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113819,8 +113826,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113897,7 +113904,7 @@
       "interactiveCount": "23w+",
       "likedCount": "15w+",
       "collectedCount": "3w+",
-      "commentsCount": "1830",
+      "commentsCount": "1841",
       "sharedCount": "4w+",
       "totalScore": 6.6,
       "relevanceScore": 3.6,
@@ -113911,8 +113918,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-26 09:00:41",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113956,8 +113963,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -113997,8 +114004,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -114085,8 +114092,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -114134,8 +114141,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -114180,8 +114187,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -114229,8 +114236,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -114260,7 +114267,7 @@
       "authorLink": "https://www.douyin.com/user/201931219537240",
       "interactiveCount": "17w+",
       "likedCount": "12w+",
-      "collectedCount": "4202",
+      "collectedCount": "4197",
       "commentsCount": "1317",
       "sharedCount": "3w+",
       "totalScore": 12.0,
@@ -114273,8 +114280,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -114317,8 +114324,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-11-27 09:00:15",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -114874,7 +114881,9 @@
       "_sentiment": "pos",
       "_pains": [],
       "_sig": "ab3ec9d6f95c",
-      "eventId": null
+      "eventId": "其他__斯里兰卡海上小火车",
+      "_eventId": "其他__斯里兰卡海上小火车",
+      "eventTitle": "斯里兰卡海上小火车"
     },
     "douyin:7712790504857908706": {
       "noteId": "douyin:7712790504857908706",
@@ -114904,8 +114913,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -114948,8 +114957,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -114992,8 +115001,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115310,8 +115319,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115360,8 +115369,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115408,8 +115417,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115456,8 +115465,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115503,8 +115512,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115550,8 +115559,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115604,8 +115613,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-11-28 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115639,8 +115648,8 @@
       "collectedCount": "2852",
       "commentsCount": "285",
       "sharedCount": "1394",
-      "totalScore": 6.85,
-      "relevanceScore": 3.85,
+      "totalScore": 7.32,
+      "relevanceScore": 4.32,
       "popularityScore": 1.5,
       "recencyScore": 1.5,
       "matchedKeywords": [
@@ -115651,8 +115660,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-11-29 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -115830,8 +115839,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-11-29 09:00:02",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -115875,8 +115884,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -115918,8 +115927,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -115961,8 +115970,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -115982,23 +115991,23 @@
     },
     "6b0ff80e0000000020005325": {
       "noteId": "6b0ff80e0000000020005325",
-      "platform": "douyin",
+      "platform": "xhs",
       "title": "火车上再也不敢换铺了 #模拟恐怖",
       "desc": "火车上再也不敢换铺了 #模拟恐怖",
-      "authorNickname": "新世纪动画",
-      "authorId": "1810270962063323",
-      "authorFans": "3515",
-      "createTime": "2026-12-02 18:54:53",
-      "noteLink": "https://www.iesdouyin.com/share/video/7714658450467472758",
-      "authorLink": "https://www.douyin.com/user/1810270962063323",
-      "interactiveCount": "7w+",
-      "likedCount": "4w+",
-      "collectedCount": "5000+",
-      "commentsCount": "471",
-      "sharedCount": "1w+",
-      "totalScore": 6.6,
-      "relevanceScore": 3.6,
-      "popularityScore": 1.0,
+      "authorNickname": "Pika",
+      "authorId": "6243bcc90000000010009047",
+      "authorFans": "1w+",
+      "createTime": "2026-12-02 18:50:54",
+      "noteLink": "https://www.xiaohongshu.com/explore/6b0ff80e0000000020005325",
+      "authorLink": "https://www.xiaohongshu.com/user/profile/6243bcc90000000010009047",
+      "interactiveCount": "1w+",
+      "likedCount": "1w+",
+      "collectedCount": "710",
+      "commentsCount": "188",
+      "sharedCount": "586",
+      "totalScore": 7.86,
+      "relevanceScore": 3.86,
+      "popularityScore": 2.0,
       "recencyScore": 2.0,
       "matchedKeywords": [
         "火车"
@@ -116007,8 +116016,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 2,
       "sources": [
         {
@@ -116059,8 +116068,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116102,8 +116111,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116146,8 +116155,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116189,8 +116198,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116232,8 +116241,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116277,8 +116286,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116309,10 +116318,10 @@
       "collectedCount": "120",
       "commentsCount": "182",
       "sharedCount": "117",
-      "totalScore": 6.82,
+      "totalScore": 6.32,
       "relevanceScore": 3.82,
       "popularityScore": 1.0,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "matchedKeywords": [
         "火车"
       ],
@@ -116320,8 +116329,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116363,8 +116372,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116406,8 +116415,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116451,8 +116460,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116483,8 +116492,8 @@
       "collectedCount": "1587",
       "commentsCount": "2293",
       "sharedCount": "2w+",
-      "totalScore": 6.9,
-      "relevanceScore": 2.4,
+      "totalScore": 8.42,
+      "relevanceScore": 3.92,
       "popularityScore": 3.0,
       "recencyScore": 1.5,
       "matchedKeywords": [
@@ -116495,8 +116504,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -116540,8 +116549,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116583,8 +116592,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116628,8 +116637,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116660,10 +116669,10 @@
       "collectedCount": "4315",
       "commentsCount": "179",
       "sharedCount": "158",
-      "totalScore": 7.8,
+      "totalScore": 7.3,
       "relevanceScore": 3.8,
       "popularityScore": 2.0,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "matchedKeywords": [
         "高铁"
       ],
@@ -116671,8 +116680,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116705,8 +116714,8 @@
       "collectedCount": "220",
       "commentsCount": "793",
       "sharedCount": "15",
-      "totalScore": 7.41,
-      "relevanceScore": 3.91,
+      "totalScore": 7.32,
+      "relevanceScore": 3.82,
       "popularityScore": 2.0,
       "recencyScore": 1.5,
       "matchedKeywords": [
@@ -116717,8 +116726,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -116762,8 +116771,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116805,8 +116814,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -116819,7 +116828,9 @@
       "_sentiment": "neu",
       "_pains": [],
       "_sig": "8598f56c7bca",
-      "eventId": null
+      "eventId": "乘车提示__高铁侠",
+      "_eventId": "乘车提示__高铁侠",
+      "eventTitle": "高铁侠"
     },
     "6b0bb7d6000000001c033eec": {
       "noteId": "6b0bb7d6000000001c033eec",
@@ -116837,8 +116848,8 @@
       "collectedCount": "201",
       "commentsCount": "491",
       "sharedCount": "690",
-      "totalScore": 8.75,
-      "relevanceScore": 5.75,
+      "totalScore": 12.77,
+      "relevanceScore": 9.77,
       "popularityScore": 1.0,
       "recencyScore": 2.0,
       "matchedKeywords": [
@@ -116850,8 +116861,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 5,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 6,
       "dupCount": 1,
       "sources": [
         {
@@ -116882,15 +116893,15 @@
       "createTime": "2026-11-26 17:01:12",
       "noteLink": "https://www.xiaohongshu.com/explore/6b07b375000000001c03038f",
       "authorLink": "https://www.xiaohongshu.com/user/profile/5d74c5440000000001002745",
-      "interactiveCount": "1049",
-      "likedCount": "651",
-      "collectedCount": "372",
-      "commentsCount": "26",
+      "interactiveCount": "1197",
+      "likedCount": "733",
+      "collectedCount": "435",
+      "commentsCount": "29",
       "sharedCount": "2",
-      "totalScore": 6.86,
+      "totalScore": 6.36,
       "relevanceScore": 3.86,
       "popularityScore": 1.0,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "matchedKeywords": [
         "高铁"
       ],
@@ -116898,8 +116909,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-03 19:42:48",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -116945,8 +116956,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117042,8 +117053,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117135,8 +117146,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117270,8 +117281,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -117304,8 +117315,8 @@
       "collectedCount": "37",
       "commentsCount": "139",
       "sharedCount": "127",
-      "totalScore": 12.85,
-      "relevanceScore": 9.85,
+      "totalScore": 12.71,
+      "relevanceScore": 9.71,
       "popularityScore": 1.0,
       "recencyScore": 2.0,
       "matchedKeywords": [
@@ -117318,8 +117329,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -117352,8 +117363,8 @@
       "createTime": "2026-12-01 18:24:31",
       "noteLink": "https://www.xiaohongshu.com/explore/6b0ea05f000000002803addc",
       "authorLink": "https://www.xiaohongshu.com/user/profile/6444d090000000001002822f",
-      "interactiveCount": "3091",
-      "likedCount": "3017",
+      "interactiveCount": "3094",
+      "likedCount": "3020",
       "collectedCount": "57",
       "commentsCount": "17",
       "sharedCount": "35",
@@ -117368,8 +117379,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117459,8 +117470,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117502,8 +117513,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117545,8 +117556,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117589,8 +117600,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117636,8 +117647,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 9,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 12,
       "dupCount": 1,
       "sources": [
         {
@@ -117670,8 +117681,8 @@
       "collectedCount": "568",
       "commentsCount": "47",
       "sharedCount": "110",
-      "totalScore": 6.44,
-      "relevanceScore": 4.44,
+      "totalScore": 6.43,
+      "relevanceScore": 4.43,
       "popularityScore": 1.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -117681,8 +117692,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117704,19 +117715,19 @@
       "desc": "测评48h绿皮火车去新疆到底烧不烧心？看看我白不白活 #新疆#新疆旅游攻略#绿皮火车#旅游出行逛名创#名创优品",
       "authorNickname": "嘿莉",
       "authorId": "3271738522347159",
-      "authorFans": "123w+",
+      "authorFans": "124w+",
       "createTime": "2026-11-28 18:30:37",
       "noteLink": "https://www.iesdouyin.com/share/video/7712800270350142783",
       "authorLink": "https://www.douyin.com/user/3271738522347159",
-      "interactiveCount": "51w+",
-      "likedCount": "34w+",
+      "interactiveCount": "54w+",
+      "likedCount": "36w+",
       "collectedCount": "2w+",
       "commentsCount": "1w+",
-      "sharedCount": "13w+",
-      "totalScore": 7.1,
+      "sharedCount": "14w+",
+      "totalScore": 6.6,
       "relevanceScore": 3.6,
       "popularityScore": 2.0,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -117725,8 +117736,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117771,8 +117782,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117817,8 +117828,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117864,8 +117875,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -117911,8 +117922,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117945,10 +117956,10 @@
       "collectedCount": "5000+",
       "commentsCount": "3974",
       "sharedCount": "2w+",
-      "totalScore": 7.1,
+      "totalScore": 6.6,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -117957,8 +117968,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -117987,10 +117998,10 @@
       "noteLink": "https://www.iesdouyin.com/share/video/7713877521120415014",
       "authorLink": "https://www.douyin.com/user/835249814119518",
       "interactiveCount": "8w+",
-      "likedCount": "6w+",
-      "collectedCount": "1551",
+      "likedCount": "7w+",
+      "collectedCount": "1614",
       "commentsCount": "5000+",
-      "sharedCount": "1881",
+      "sharedCount": "1952",
       "totalScore": 12.0,
       "relevanceScore": 9.0,
       "popularityScore": 1.5,
@@ -118003,8 +118014,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118035,8 +118046,8 @@
       "interactiveCount": "10w+",
       "likedCount": "9w+",
       "collectedCount": "5000+",
-      "commentsCount": "329",
-      "sharedCount": "1330",
+      "commentsCount": "338",
+      "sharedCount": "1365",
       "totalScore": 6.6,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
@@ -118049,8 +118060,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118081,10 +118092,10 @@
       "collectedCount": "505",
       "commentsCount": "539",
       "sharedCount": "5000+",
-      "totalScore": 6.6,
+      "totalScore": 6.1,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -118093,8 +118104,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118137,8 +118148,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118169,10 +118180,10 @@
       "collectedCount": "5000+",
       "commentsCount": "5000+",
       "sharedCount": "2w+",
-      "totalScore": 6.6,
+      "totalScore": 6.1,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -118181,8 +118192,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118313,8 +118324,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118386,9 +118397,9 @@
       "authorLink": "https://www.douyin.com/user/4065372181380523",
       "interactiveCount": "6w+",
       "likedCount": "5w+",
-      "collectedCount": "4488",
-      "commentsCount": "4471",
-      "sharedCount": "1313",
+      "collectedCount": "4568",
+      "commentsCount": "4560",
+      "sharedCount": "1348",
       "totalScore": 6.1,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
@@ -118401,8 +118412,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-03 19:42:48",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -118445,8 +118456,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118491,8 +118502,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118537,8 +118548,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118612,14 +118623,14 @@
       "createTime": "2026-11-30 18:00:14",
       "noteLink": "https://www.iesdouyin.com/share/video/7713145883906313522",
       "authorLink": "https://www.douyin.com/user/4303924694356908",
-      "interactiveCount": "11w+",
-      "likedCount": "8w+",
-      "collectedCount": "1w+",
-      "commentsCount": "294",
+      "interactiveCount": "14w+",
+      "likedCount": "11w+",
+      "collectedCount": "2w+",
+      "commentsCount": "336",
       "sharedCount": "5000+",
-      "totalScore": 6.6,
+      "totalScore": 7.1,
       "relevanceScore": 3.6,
-      "popularityScore": 1.5,
+      "popularityScore": 2.0,
       "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
@@ -118629,8 +118640,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118673,8 +118684,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -118721,8 +118732,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -118797,19 +118808,19 @@
       "desc": "12306上线新功能：请不要为我分配静音车厢。",
       "authorNickname": "封面新闻",
       "authorId": "96245704530",
-      "authorFans": "2708w+",
+      "authorFans": "2707w+",
       "createTime": "2026-12-02 16:34:51",
       "noteLink": "https://www.iesdouyin.com/share/video/7714622367125420281",
       "authorLink": "https://www.douyin.com/user/96245704530",
       "interactiveCount": "1w+",
       "likedCount": "5000+",
-      "collectedCount": "813",
-      "commentsCount": "2164",
-      "sharedCount": "4555",
-      "totalScore": 11.5,
+      "collectedCount": "828",
+      "commentsCount": "2188",
+      "sharedCount": "4612",
+      "totalScore": 11.0,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "12306",
@@ -118820,8 +118831,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 3,
       "sources": [
         {
@@ -118861,14 +118872,14 @@
       "noteLink": "https://www.iesdouyin.com/share/video/7714655839282301157",
       "authorLink": "https://www.douyin.com/user/97291909734",
       "interactiveCount": "1w+",
-      "likedCount": "4356",
-      "collectedCount": "447",
-      "commentsCount": "2925",
+      "likedCount": "4359",
+      "collectedCount": "445",
+      "commentsCount": "2924",
       "sharedCount": "2560",
-      "totalScore": 11.5,
+      "totalScore": 11.0,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "12306",
@@ -118880,8 +118891,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 7,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 8,
       "dupCount": 1,
       "sources": [
         {
@@ -118911,14 +118922,14 @@
       "noteLink": "https://www.iesdouyin.com/share/video/7714674151188876587",
       "authorLink": "https://www.douyin.com/user/73846389230",
       "interactiveCount": "5000+",
-      "likedCount": "3594",
-      "collectedCount": "587",
-      "commentsCount": "3856",
-      "sharedCount": "522",
-      "totalScore": 11.5,
+      "likedCount": "3588",
+      "collectedCount": "582",
+      "commentsCount": "3849",
+      "sharedCount": "523",
+      "totalScore": 11.0,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "12306",
@@ -118930,8 +118941,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 6,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 7,
       "dupCount": 1,
       "sources": [
         {
@@ -118965,10 +118976,10 @@
       "collectedCount": "653",
       "commentsCount": "269",
       "sharedCount": "3843",
-      "totalScore": 11.0,
+      "totalScore": 10.5,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
-      "recencyScore": 1.5,
+      "recencyScore": 1.0,
       "isPromotion": false,
       "matchedKeywords": [
         "12306"
@@ -118978,8 +118989,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -119026,8 +119037,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -119075,8 +119086,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-03 19:42:48",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -119680,8 +119691,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -119729,8 +119740,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -119774,8 +119785,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -119788,7 +119799,9 @@
       "_sentiment": "pos",
       "_pains": [],
       "_sig": "51007f6ac4c0",
-      "eventId": null
+      "eventId": "乘车提示__人生第一次坐高铁",
+      "_eventId": "乘车提示__人生第一次坐高铁",
+      "eventTitle": "人生第一次坐高铁"
     },
     "6b0fe60c000000002803fafd": {
       "noteId": "6b0fe60c000000002803fafd",
@@ -119806,8 +119819,8 @@
       "collectedCount": "84",
       "commentsCount": "1407",
       "sharedCount": "457",
-      "totalScore": 12.85,
-      "relevanceScore": 9.85,
+      "totalScore": 13.0,
+      "relevanceScore": 10.0,
       "popularityScore": 1.0,
       "recencyScore": 2.0,
       "matchedKeywords": [
@@ -119821,8 +119834,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -119856,8 +119869,8 @@
       "collectedCount": "415",
       "commentsCount": "56",
       "sharedCount": "36",
-      "totalScore": 5.92,
-      "relevanceScore": 3.92,
+      "totalScore": 5.93,
+      "relevanceScore": 3.93,
       "popularityScore": 1.0,
       "recencyScore": 1.0,
       "matchedKeywords": [
@@ -119867,8 +119880,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -119911,8 +119924,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -119954,8 +119967,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -119995,8 +120008,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120040,8 +120053,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120083,8 +120096,8 @@
       ],
       "dimensions": [],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120116,8 +120129,8 @@
       "authorLink": "https://www.xiaohongshu.com/user/profile/6444d090000000001002822f",
       "interactiveCount": "1w+",
       "likedCount": "1w+",
-      "collectedCount": "549",
-      "commentsCount": "567",
+      "collectedCount": "543",
+      "commentsCount": "568",
       "sharedCount": "5000+",
       "totalScore": 9.68,
       "relevanceScore": 5.68,
@@ -120130,8 +120143,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120164,11 +120177,11 @@
       "authorLink": "https://www.xiaohongshu.com/user/profile/64b898310000000014037b21",
       "interactiveCount": "5000+",
       "likedCount": "5000+",
-      "collectedCount": "532",
-      "commentsCount": "593",
+      "collectedCount": "555",
+      "commentsCount": "618",
       "sharedCount": "5000+",
-      "totalScore": 9.25,
-      "relevanceScore": 5.75,
+      "totalScore": 9.26,
+      "relevanceScore": 5.76,
       "popularityScore": 1.5,
       "recencyScore": 2.0,
       "matchedKeywords": [
@@ -120178,8 +120191,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120226,8 +120239,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-04 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120240,7 +120253,9 @@
       "_sentiment": "pos",
       "_pains": [],
       "_sig": "e745cab37b5a",
-      "eventId": null
+      "eventId": "其他__苏黎世4路电车艺术之旅",
+      "_eventId": "其他__苏黎世4路电车艺术之旅",
+      "eventTitle": "苏黎世4路电车艺术之旅"
     },
     "douyin:7709663184949118322": {
       "noteId": "douyin:7709663184949118322",
@@ -120270,8 +120285,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120345,7 +120360,7 @@
       "authorLink": "https://www.douyin.com/user/100070948506",
       "interactiveCount": "6w+",
       "likedCount": "5w+",
-      "collectedCount": "1239",
+      "collectedCount": "1253",
       "commentsCount": "5000+",
       "sharedCount": "5000+",
       "totalScore": 6.6,
@@ -120360,8 +120375,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120374,7 +120389,9 @@
       "_sentiment": "neu",
       "_pains": [],
       "_sig": "717414f9a9f5",
-      "eventId": null
+      "eventId": "其他__杭州火车东站肯德基",
+      "_eventId": "其他__杭州火车东站肯德基",
+      "eventTitle": "杭州火车东站肯德基"
     },
     "douyin:7714627129660493094": {
       "noteId": "douyin:7714627129660493094",
@@ -120450,8 +120467,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120494,8 +120511,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120538,8 +120555,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120561,14 +120578,14 @@
       "desc": "“短途蹭饭商务座”将成历史，高铁商务座起步价按100千米算 近日，极目新闻记者注意到，铁路12306官网更新了《中国国家铁路集团有限公司铁路客运价格规则》，其中对旅客票价的起码里程进行调整，新规将于2026年12月28日起施行。\n根据新规，普速旅客列车硬座、软座客票起码里程为20千米，空调票20千米，加快票100千米，卧铺票400千米。动车组旅客列车二等座、多功能座、一等座、优选一等座、特等座等为20千米，商务座100千米，二等卧、一等卧、动卧、高级动卧等400千米。\n换言之，乘客乘坐高铁商务座时，即使里程不足100千米，也按照100千米的票价计算。这意味着此前网络流传的“短途蹭饭商务座”即将成为历史。\n所谓“短途蹭饭商务座”，是指有的旅客花费低价购买同城或短途的高铁商务座，即可享受与长途商务座同等待遇。\n以武汉站至汉口站的G1136次列车为例，该列车商务座价格虽然仅为40元，全程只有20分钟，但仍可体验商务座休息室、茶水、小食、引导出站等服务，并且该列车座席支持积分支付，相当于乘客可以“免费”乘坐商务座。这种“低成本”的出行方式吸引不少乘客来“薅羊毛”。\n在社交平台上，有网友专门拍摄乘坐短途商务座“薅羊毛”的攻略视频，还有短视频博主以此为主题体验全国各地的短途商务座。\n据极目新闻此前报道，“薅短途商务座羊毛”刚刚兴起时，记者曾在2023年实地体验了一回从长春站至长春西站的高铁商务座，车程10分钟，票价28.5元。记者用12306乘车积分兑换了一张车票，等于没有花钱，车厢内有零食礼盒和矿泉水。\n当时，记者询问短途商务座的情况，工作人员表示，最近见到的大学生特别多，尤其是周末和节假日时间，几乎购买的都是短途商务座。短途和长途对她们而言没有区别，都是一样的服务。\n2026年12月3日上午，记者打开12306APP发现，未来15日仍可通过上述方式，购买价格较低的商务座席。对此，记者咨询12306客服了解到，乘坐短途高铁商务座的乘客，如果是跨局承运的线路，且正好在餐点，会有餐食供应，具体情况以列车实际情况为准。目前，暂时未收到关于短途商务座调整的相关通知。（来源：极目新闻  编辑：林今）",
       "authorNickname": "荆楚网",
       "authorId": "101141766930",
-      "authorFans": "682w+",
+      "authorFans": "683w+",
       "createTime": "2026-12-03 21:28:04",
       "noteLink": "https://www.iesdouyin.com/share/video/7715068891218578723",
       "authorLink": "https://www.douyin.com/user/101141766930",
-      "interactiveCount": "1w+",
+      "interactiveCount": "2w+",
       "likedCount": "5000+",
-      "collectedCount": "806",
-      "commentsCount": "4280",
+      "collectedCount": "803",
+      "commentsCount": "4297",
       "sharedCount": "5000+",
       "totalScore": 11.5,
       "relevanceScore": 9.0,
@@ -120583,8 +120600,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 2,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 3,
       "dupCount": 1,
       "sources": [
         {
@@ -120613,11 +120630,11 @@
       "createTime": "2026-12-03 14:45:34",
       "noteLink": "https://www.iesdouyin.com/share/video/7714965232514338111",
       "authorLink": "https://www.douyin.com/user/69721760111",
-      "interactiveCount": "4168",
-      "likedCount": "3730",
-      "collectedCount": "90",
+      "interactiveCount": "4316",
+      "likedCount": "3864",
+      "collectedCount": "98",
       "commentsCount": "95",
-      "sharedCount": "253",
+      "sharedCount": "259",
       "totalScore": 11.5,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
@@ -120633,8 +120650,8 @@
         "选座车厢"
       ],
       "firstSeen": "2026-12-04 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 4,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 5,
       "dupCount": 1,
       "sources": [
         {
@@ -120679,8 +120696,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120693,7 +120710,9 @@
       "_sentiment": "pos",
       "_pains": [],
       "_sig": "afa1a026d6b9",
-      "eventId": null
+      "eventId": "其他__釜山胶囊小火车",
+      "_eventId": "其他__釜山胶囊小火车",
+      "eventTitle": "釜山胶囊小火车"
     },
     "6b0b9db90000000009023d06": {
       "noteId": "6b0b9db90000000009023d06",
@@ -120722,8 +120741,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120736,7 +120755,9 @@
       "_sentiment": "pos",
       "_pains": [],
       "_sig": "f905a46357f7",
-      "eventId": null
+      "eventId": "其他__京都岚山小火车",
+      "_eventId": "其他__京都岚山小火车",
+      "eventTitle": "京都岚山小火车"
     },
     "6afc4a880000000022039047": {
       "noteId": "6afc4a880000000022039047",
@@ -120765,8 +120786,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120810,8 +120831,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120855,8 +120876,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120900,8 +120921,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120943,8 +120964,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -120977,8 +120998,8 @@
       "collectedCount": "32",
       "commentsCount": "192",
       "sharedCount": "86",
-      "totalScore": 12.95,
-      "relevanceScore": 9.95,
+      "totalScore": 12.83,
+      "relevanceScore": 9.83,
       "popularityScore": 1.0,
       "recencyScore": 2.0,
       "matchedKeywords": [
@@ -120987,12 +121008,12 @@
         "静音车厢"
       ],
       "dimensions": [
-        "选座车厢",
-        "票务规则"
+        "票务规则",
+        "选座车厢"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 3,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 4,
       "dupCount": 1,
       "sources": [
         {
@@ -121026,10 +121047,10 @@
       "collectedCount": "3625",
       "commentsCount": "463",
       "sharedCount": "3w+",
-      "totalScore": 7.1,
+      "totalScore": 6.6,
       "relevanceScore": 3.6,
       "popularityScore": 1.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "火车"
@@ -121038,8 +121059,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121065,11 +121086,11 @@
       "createTime": "2026-12-04 19:04:41",
       "noteLink": "https://www.iesdouyin.com/share/video/7715403064068427008",
       "authorLink": "https://www.douyin.com/user/2422929288873708",
-      "interactiveCount": "3w+",
-      "likedCount": "2w+",
-      "collectedCount": "1917",
-      "commentsCount": "484",
-      "sharedCount": "1443",
+      "interactiveCount": "5w+",
+      "likedCount": "4w+",
+      "collectedCount": "3539",
+      "commentsCount": "910",
+      "sharedCount": "2662",
       "totalScore": 6.6,
       "relevanceScore": 3.6,
       "popularityScore": 1.0,
@@ -121082,8 +121103,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121114,10 +121135,10 @@
       "collectedCount": "3128",
       "commentsCount": "3698",
       "sharedCount": "7w+",
-      "totalScore": 7.6,
+      "totalScore": 7.1,
       "relevanceScore": 3.6,
       "popularityScore": 2.0,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "高铁"
@@ -121126,8 +121147,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121153,18 +121174,18 @@
       "desc": "红星林业局公司：东北玩雪打卡项目+1“真人版火箭发射”#冰雪森林童话伊春#乘最北高铁游童话伊春#冰雪童话伊步直达",
       "authorNickname": "森工红星",
       "authorId": "108931356973",
-      "authorFans": "--",
+      "authorFans": "1881",
       "createTime": "2026-12-04 09:17:55",
       "noteLink": "https://www.iesdouyin.com/share/video/7715251940167424162",
       "authorLink": "https://www.douyin.com/user/108931356973",
-      "interactiveCount": "13w+",
-      "likedCount": "8w+",
-      "collectedCount": "5000+",
-      "commentsCount": "5000+",
-      "sharedCount": "4w+",
-      "totalScore": 7.1,
+      "interactiveCount": "51w+",
+      "likedCount": "27w+",
+      "collectedCount": "1w+",
+      "commentsCount": "1w+",
+      "sharedCount": "21w+",
+      "totalScore": 7.6,
       "relevanceScore": 3.6,
-      "popularityScore": 1.5,
+      "popularityScore": 2.0,
       "recencyScore": 2.0,
       "isPromotion": false,
       "matchedKeywords": [
@@ -121174,8 +121195,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121218,8 +121239,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121246,15 +121267,15 @@
       "desc": "高铁上买2元水得厚着脸皮问4次？媒体评：乘客“社死”才有平价，丢的是公共服务的脸 #精选主播说  #媒体原创",
       "authorNickname": "长江云新闻",
       "authorId": "104028091847",
-      "authorFans": "3274w+",
+      "authorFans": "3275w+",
       "createTime": "2026-12-03 20:04:25",
       "noteLink": "https://www.iesdouyin.com/share/video/7715047344617704754",
       "authorLink": "https://www.douyin.com/user/104028091847",
-      "interactiveCount": "5w+",
-      "likedCount": "3w+",
-      "collectedCount": "1339",
+      "interactiveCount": "6w+",
+      "likedCount": "4w+",
+      "collectedCount": "1559",
       "commentsCount": "1w+",
-      "sharedCount": "3595",
+      "sharedCount": "4127",
       "totalScore": 12.0,
       "relevanceScore": 9.0,
       "popularityScore": 1.0,
@@ -121267,8 +121288,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121316,8 +121337,8 @@
         "出行服务"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121362,8 +121383,8 @@
         "场景灵感"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121385,15 +121406,15 @@
       "desc": "据极目新闻 近日，铁路12306官网更新了《中国国家铁路集团有限公司铁路客运价格规则》，其中对旅客票价的起码里程进行调整，新规将于2026年12月28日起施行。 根据新规，普速旅客列车硬座、软座客票起码里程为20千米，空调票20千米，加快票100千米，卧铺票400千米。动车组旅客列车二等座、多功能座、一等座、优选一等座、特等座等为20千米，商务座100千米，二等卧、一等卧、动卧、高级动卧等400千米。 换言之，乘客乘坐高铁商务座时，即使里程不足100千米，也按照100千米的票价计算。这意味着此前网络流传的“短途蹭饭商务座”即将成为历史。",
       "authorNickname": "逐浪新闻",
       "authorId": "97204287630",
-      "authorFans": "2709w+",
+      "authorFans": "2710w+",
       "createTime": "2026-12-04 08:44:26",
       "noteLink": "https://www.iesdouyin.com/share/video/7715243195960970511",
       "authorLink": "https://www.douyin.com/user/97204287630",
-      "interactiveCount": "2415",
-      "likedCount": "1592",
-      "collectedCount": "228",
-      "commentsCount": "290",
-      "sharedCount": "305",
+      "interactiveCount": "2440",
+      "likedCount": "1604",
+      "collectedCount": "226",
+      "commentsCount": "294",
+      "sharedCount": "316",
       "totalScore": 11.5,
       "relevanceScore": 9.0,
       "popularityScore": 0.5,
@@ -121407,8 +121428,8 @@
         "购票抢票"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121442,10 +121463,10 @@
       "collectedCount": "5w+",
       "commentsCount": "1149",
       "sharedCount": "6w+",
-      "totalScore": 12.5,
+      "totalScore": 12.0,
       "relevanceScore": 9.0,
       "popularityScore": 1.5,
-      "recencyScore": 2.0,
+      "recencyScore": 1.5,
       "isPromotion": false,
       "matchedKeywords": [
         "学生票"
@@ -121454,8 +121475,8 @@
         "票务规则"
       ],
       "firstSeen": "2026-12-05 09:00:03",
-      "lastSeen": "2026-12-05 09:00:03",
-      "crawlCount": 1,
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 2,
       "dupCount": 1,
       "sources": [
         {
@@ -121470,7 +121491,9 @@
         "优惠次数用完"
       ],
       "_sig": "4fb25c6e548e",
-      "eventId": null
+      "eventId": "学生票新规__学生票次数用完",
+      "_eventId": "学生票新规__学生票次数用完",
+      "eventTitle": "学生票次数用完"
     },
     "douyin:7715283107410565110": {
       "noteId": "douyin:7715283107410565110",
@@ -121663,6 +121686,338 @@
       ],
       "_sig": "327c9f1300d5",
       "eventId": null
+    },
+    "6b096db3000000001803ba0c": {
+      "noteId": "6b096db3000000001803ba0c",
+      "platform": "xhs",
+      "title": "高铁站新型骗局曝光！",
+      "desc": "#车站骗局 #出行反诈 #防骗指南 #反诈提醒 #防骗科普 #火车站防骗技巧 #安全出行 #全民反诈 #反诈科普 #警惕车站诈骗",
+      "authorNickname": "避险安全研习社",
+      "authorId": "6234506100000000100083ed",
+      "authorFans": "3w+",
+      "createTime": "2026-11-27 19:46:59",
+      "noteLink": "https://www.xiaohongshu.com/explore/6b096db3000000001803ba0c",
+      "authorLink": "https://www.xiaohongshu.com/user/profile/6234506100000000100083ed",
+      "interactiveCount": "4514",
+      "likedCount": "3731",
+      "collectedCount": "755",
+      "commentsCount": "28",
+      "sharedCount": "759",
+      "totalScore": 12.19,
+      "relevanceScore": 9.69,
+      "popularityScore": 1.0,
+      "recencyScore": 1.5,
+      "matchedKeywords": [
+        "高铁"
+      ],
+      "dimensions": [
+        "出行服务"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "xhs",
+          "author": "避险安全研习社",
+          "noteId": "6b096db3000000001803ba0c"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "车站骗局",
+        "出行安全"
+      ],
+      "_sig": "01f312b9b182",
+      "_eventId": "其他__高铁站新型骗局",
+      "eventId": "其他__高铁站新型骗局",
+      "eventTitle": "高铁站新型骗局"
+    },
+    "douyin:7715466230845213946": {
+      "noteId": "douyin:7715466230845213946",
+      "platform": "douyin",
+      "title": "坐个火车一波三折，第一次见这么野生的小站",
+      "desc": "坐个火车一波三折，第一次见这么野生的小站",
+      "authorNickname": "果师傅旅行记录",
+      "authorId": "2252235068945887",
+      "authorFans": "96w+",
+      "createTime": "2026-12-05 17:01:10",
+      "noteLink": "https://www.iesdouyin.com/share/video/7715466230845213946",
+      "authorLink": "https://www.douyin.com/user/2252235068945887",
+      "interactiveCount": "4w+",
+      "likedCount": "3w+",
+      "collectedCount": "3246",
+      "commentsCount": "2079",
+      "sharedCount": "5000+",
+      "totalScore": 6.6,
+      "relevanceScore": 3.6,
+      "popularityScore": 1.0,
+      "recencyScore": 2.0,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "火车"
+      ],
+      "dimensions": [
+        "场景灵感"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "果师傅旅行记录",
+          "noteId": "douyin:7715466230845213946"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "小站体验差",
+        "行程波折"
+      ],
+      "_sig": "96c183e5fa63",
+      "eventId": null
+    },
+    "douyin:7715667703234591590": {
+      "noteId": "douyin:7715667703234591590",
+      "platform": "douyin",
+      "title": "高铁2元的水，要脸皮厚才买到？ #媒体人精选计划 #高铁餐饮高溢价问题引关注 #高铁盒饭",
+      "desc": "高铁2元的水，要脸皮厚才买到？ #媒体人精选计划 #高铁餐饮高溢价问题引关注 #高铁盒饭",
+      "authorNickname": "评论员刘雪松",
+      "authorId": "2933120709700776",
+      "authorFans": "959w+",
+      "createTime": "2026-12-05 12:11:18",
+      "noteLink": "https://www.iesdouyin.com/share/video/7715667703234591590",
+      "authorLink": "https://www.douyin.com/user/2933120709700776",
+      "interactiveCount": "5w+",
+      "likedCount": "4w+",
+      "collectedCount": "2556",
+      "commentsCount": "5000+",
+      "sharedCount": "2269",
+      "totalScore": 12.0,
+      "relevanceScore": 9.0,
+      "popularityScore": 1.0,
+      "recencyScore": 2.0,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "高铁"
+      ],
+      "dimensions": [
+        "出行服务",
+        "场景灵感"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "评论员刘雪松",
+          "noteId": "douyin:7715667703234591590"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "餐饮高溢价",
+        "买水难"
+      ],
+      "_sig": "d67c936c4fbe",
+      "_eventId": "乘车提示__高铁购买便宜水",
+      "eventId": "乘车提示__高铁购买便宜水",
+      "eventTitle": "高铁购买便宜水"
+    },
+    "douyin:7715619149758117860": {
+      "noteId": "douyin:7715619149758117860",
+      "platform": "douyin",
+      "title": "狗子遭到火车撞击。 #纪录片#火车#宠物狗",
+      "desc": "狗子遭到火车撞击。 #纪录片#火车#宠物狗",
+      "authorNickname": "老张动物园",
+      "authorId": "343464081896142",
+      "authorFans": "260w+",
+      "createTime": "2026-12-05 09:02:53",
+      "noteLink": "https://www.iesdouyin.com/share/video/7715619149758117860",
+      "authorLink": "https://www.douyin.com/user/343464081896142",
+      "interactiveCount": "1412",
+      "likedCount": "1067",
+      "collectedCount": "242",
+      "commentsCount": "13",
+      "sharedCount": "90",
+      "totalScore": 2.5,
+      "relevanceScore": 0.0,
+      "popularityScore": 0.5,
+      "recencyScore": 2.0,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "火车宠物"
+      ],
+      "dimensions": [
+        "场景灵感"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "老张动物园",
+          "noteId": "douyin:7715619149758117860"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "火车撞击"
+      ],
+      "_sig": "4e5e6c75fa2c",
+      "eventId": null
+    },
+    "douyin:7711305312234720868": {
+      "noteId": "douyin:7711305312234720868",
+      "platform": "douyin",
+      "title": "辣妹制裁霸座女 「本作品使用 LibTV 制作」#LibTV #LibTV创作者成长计划 #辣妹 #",
+      "desc": "辣妹制裁霸座女 「本作品使用 LibTV 制作」#LibTV #LibTV创作者成长计划 #辣妹 #爽剧 #霸座",
+      "authorNickname": "蛋哥也叫大哥",
+      "authorId": "7634766502097388601",
+      "authorFans": "4w+",
+      "createTime": "2026-11-23 18:03:00",
+      "noteLink": "https://www.iesdouyin.com/share/video/7711305312234720868",
+      "authorLink": "https://www.douyin.com/user/7634766502097388601",
+      "interactiveCount": "2w+",
+      "likedCount": "2w+",
+      "collectedCount": "1286",
+      "commentsCount": "117",
+      "sharedCount": "2147",
+      "totalScore": 11.0,
+      "relevanceScore": 9.0,
+      "popularityScore": 1.0,
+      "recencyScore": 1.0,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "霸座"
+      ],
+      "dimensions": [
+        "出行服务"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "蛋哥也叫大哥",
+          "noteId": "douyin:7711305312234720868"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "霸座"
+      ],
+      "_sig": "dbb097fbdea7",
+      "eventId": null
+    },
+    "douyin:7710585494442595008": {
+      "noteId": "douyin:7710585494442595008",
+      "platform": "douyin",
+      "title": "外籍男子撕票霸座耍横，当场治服太解气！ #遵守公共秩序 #不文明行为 #正能量短剧 #AI短视频 #",
+      "desc": "外籍男子撕票霸座耍横，当场治服太解气！ #遵守公共秩序 #不文明行为 #正能量短剧 #AI短视频 #AI生成视频",
+      "authorNickname": "盗风",
+      "authorId": "107860964623",
+      "authorFans": "15w+",
+      "createTime": "2026-11-21 19:29:44",
+      "noteLink": "https://www.iesdouyin.com/share/video/7710585494442595008",
+      "authorLink": "https://www.douyin.com/user/107860964623",
+      "interactiveCount": "5000+",
+      "likedCount": "5000+",
+      "collectedCount": "2060",
+      "commentsCount": "869",
+      "sharedCount": "21",
+      "totalScore": 10.5,
+      "relevanceScore": 9.0,
+      "popularityScore": 0.5,
+      "recencyScore": 1.0,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "霸座"
+      ],
+      "dimensions": [
+        "出行服务"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "盗风",
+          "noteId": "douyin:7710585494442595008"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "霸座",
+        "撕票"
+      ],
+      "_sig": "94369b03d1ea",
+      "eventId": null
+    },
+    "douyin:7709355703765157797": {
+      "noteId": "douyin:7709355703765157797",
+      "platform": "douyin",
+      "title": "#沧桑大叔 #夹叙夹议#霸座#执法",
+      "desc": "#沧桑大叔 #夹叙夹议#霸座#执法",
+      "authorNickname": "陈旭律师",
+      "authorId": "107950951029",
+      "authorFans": "143w+",
+      "createTime": "2026-11-18 11:57:31",
+      "noteLink": "https://www.iesdouyin.com/share/video/7709355703765157797",
+      "authorLink": "https://www.douyin.com/user/107950951029",
+      "interactiveCount": "1260",
+      "likedCount": "1126",
+      "collectedCount": "35",
+      "commentsCount": "91",
+      "sharedCount": "8",
+      "totalScore": 10.0,
+      "relevanceScore": 9.0,
+      "popularityScore": 0.5,
+      "recencyScore": 0.5,
+      "isPromotion": false,
+      "matchedKeywords": [
+        "霸座"
+      ],
+      "dimensions": [
+        "出行服务"
+      ],
+      "firstSeen": "2026-12-06 09:00:44",
+      "lastSeen": "2026-12-06 09:00:44",
+      "crawlCount": 1,
+      "dupCount": 1,
+      "sources": [
+        {
+          "platform": "douyin",
+          "author": "陈旭律师",
+          "noteId": "douyin:7709355703765157797"
+        }
+      ],
+      "_relevant": true,
+      "_sentiment": "neg",
+      "_pains": [
+        "霸座"
+      ],
+      "_sig": "1e23daa3f95e",
+      "_eventId": "占座__辣妹制裁霸座女短剧",
+      "eventId": "占座__辣妹制裁霸座女短剧",
+      "eventTitle": "辣妹制裁霸座女短剧"
     }
   },
   "insights": {
@@ -121683,12 +122038,36 @@
           "douyin:7714958175073586483"
         ],
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-05",
-        "streakDays": 0,
+        "lastSeen": "2026-12-06",
         "why": "【判断】P1——铁路客运价格规则调整（商务座起步价按100千米计）属政策类变化，短期直接抬升短途商务座票价，社媒已有「短途蹭饭商务座成历史」的吐槽声量，对携程是「用户比价/退改/替代方案咨询」需求上升的窗口，但携程无法干预定价，只能做信息透明与替代推荐，故 P1 而非 P0。\n【数据】证据 5 条，动量 new，firstSeen 2026-12-04，为首次出现；样本含极目新闻对《铁路客运价格规则》更新的报道与「高铁商务座涨价离谱」类情绪表达，政策刚生效、讨论仍在发酵，streakDays=1，样本方向明确但深度不足。\n【为什么是现在】价格规则刚更新即引发媒体+社媒双线传播，短途商务座用户（含部分核心短途出行者）会在购票决策时遇到价格跳变，此刻在购票页补「价格变动说明 + 替代舱位/车次推荐」成本最低、感知最强；周报本周未提供 12306 或同程对该规则的额外动作。",
         "productImplication": "【建议动作】在购票列表页/详情页对商务座短途行程增加「起步价规则提示」轻量文案（对齐 sprint28 #33 费用明细入口位置调整的信息透明思路），并在价格对比模块挂「同行程二等座/一等座」替代推荐；不改价、不做商务座专属产品。\n【验证】灰度对比商务座短途行程的「详情页跳出率」与「舱位切换率」，观察两周；若跳出率下降且切换率上升，说明信息补齐有效。\n【边界】票价规则由铁路局制定，携程不可改价、不可干预锁座；仅能做信息展示与替代引导，规则解释口径需与 12306 官网一致，避免合规风险；商务座专属权益不在 sprint28 范围内。",
         "priority": "P1",
-        "roadmapAlignment": "NPS/体验（sprint28 #33 费用明细入口位置调整）"
+        "roadmapAlignment": "NPS/体验（sprint28 #33 费用明细入口位置调整）",
+        "streakDays": 0
+      },
+      {
+        "key": "ev:学生票新规__学生票次数用完",
+        "theme": "学生票次数用完",
+        "category": "event",
+        "sourceEventId": "学生票新规__学生票次数用完",
+        "evidenceCount": 3,
+        "momentum": "rising",
+        "momentumDelta": "近7天3 vs 前23天1",
+        "sampleNoteIds": [
+          "6b0c195f000000001802bcc2",
+          "douyin:7713941702226698587",
+          "douyin:7712425141112708790",
+          "douyin:7714644973656780260"
+        ],
+        "firstSeen": "2026-12-03",
+        "lastSeen": "2026-12-06",
+        "why": "【判断】P1——「学生票次数用完/区间不符」是 12306 规则型痛点，规则不改但解释与试错成本压在用户身上，属「12306 做不好 × 核心用户高感知」交集；sprint28 #25 学生票 Agent 已排期，本信号是确定性最高的需求输入。\n【数据】证据 2 条，动量 rising（上升中），firstSeen 2026-12-03，streakDays=1；样本含「次数用完还能买学生低价票」攻略与学习通渠道讨论，搜索意图明确指向「次数用尽后的替代方案」，与昨日 P1 判断一致且动量由平转升。\n【为什么是现在】#25 已进 sprint 且在讨论是否接入行程规划能力，此刻补需求输入成本最低；12 月正值寒假前学生购票决策期，窗口仅一次，错过需等下一学年。",
+        "productImplication": "【建议动作】把信号整理为三条具体问题（剩余次数查询 / 优惠区间校验 / 次数用尽后替代方案推荐），作为 #25 学生票 Agent 的首批语料与订前校验提示场景；只做提示与引导，不做规则突破。\n【验证】在 #25 灰度人群中观察「学生票订前放弃率」与「学生票次数类客服工单量」，两周对比一次，下降即验证有效。\n【边界】学生票规则由铁路局制定，携程不能改规则；次数与资质校验依赖 12306 接口返回，受接口能力与风控约束；产品形态只能是「提示 + 引导 + 替代推荐」，不能「代改」或「绕过」。",
+        "priority": "P1",
+        "basedOnExistingCapability": true,
+        "roadmapAlignment": "AI Agent 三条线（学生票 Agent，sprint28 #25）",
+        "valueUse": "V2",
+        "streakDays": 0
       },
       {
         "key": "ev:静音车厢__12306请勿分配静音车厢",
@@ -121704,7 +122083,7 @@
           "douyin:7714674151188876587"
         ],
         "firstSeen": "2026-12-03",
-        "lastSeen": "2026-12-05",
+        "lastSeen": "2026-12-06",
         "why": "【判断】P2——12306 已于 12-01 上线「请不要为我分配静音车厢」反向选项，静音偏好被官方直接覆盖，差异化窗口消失，按铁律「12306 已上线 → 降级」执行；本卡价值退化为「偏好能力已被官方满足」的确认信号，不再单独立项。\n【数据】证据 3 条，动量 new，firstSeen 2026-12-03，streakDays=1；样本为 12306 新功能上线及媒体报道，昨日判断已定为 P2，今日动量与证据数未变，按铁律④继承结论、仅确认不升级。\n【为什么是现在】12306 反向选项上线后，携程侧「静音车厢偏好」若继续作为差异化卖点将失去说服力；当前 sprint28 无静音偏好相关需求，强行排期会挤占 NPS/收益主线资源，故维持 P2 观察。",
         "productImplication": "【建议动作】不新建静音偏好产品；仅在选座/偏好设置的既有位置（能力地图 B1 选座模块）同步支持「不分配静音车厢」选项的透传展示，保持与 12306 口径一致，避免用户困惑。\n【验证】观察偏好设置页该选项的曝光点击率与客服相关咨询量，若咨询量无上升则说明透传已够用，无需追加投入。\n【边界】静音车厢分配规则与席位由铁路局与 12306 控制，携程只能透传偏好、不能保证分配结果；特殊选座本身受线下代售点出票能力约束（B1），不做结果承诺。",
         "priority": "P2",
@@ -121729,12 +122108,12 @@
           "6a997605000000002b000d1a"
         ],
         "firstSeen": "2026-09-10",
-        "lastSeen": "2026-12-05",
-        "streakDays": 0,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——「高铁沉浸式化妆」是内容型兴趣话题，属 V3 营销指路类，不指向购票转化或体验断点，与核心用户「快准不折腾」诉求关联弱；且动量已 fading，无升级依据。\n【数据】证据 2 条，动量 fading，firstSeen 2026-09-10（已持续近三个月），streakDays 未达阈值，样本为短视频化妆内容，属长尾兴趣内容而非痛点信号。\n【为什么是现在】该话题已过峰、动量下行，且 sprint28 无内容侧排期（C1 内容能力尚未打通到火车票场景），此刻立项无落地承载位；仅可留作未来「车厢场景内容」的素材参考。",
         "productImplication": "【建议动作】不单独立项；将「高铁化妆/车厢场景」作为未来 C1 内容能力（购票页嵌「车厢场景」内容）的候选素材标签存档，待内容能力打通后再评估。\n【验证】若后续上线车厢场景内容模块，观察该类内容的曝光-点击率是否高于均值，再决定是否加投。\n【边界】C1 内容能力当前未打通到火车票链路，无排期承载；不可为单一兴趣话题改动购票主流程；涉及用户出镜内容需注意肖像与合规审核。",
         "priority": "Observing",
-        "roadmapAlignment": "无"
+        "roadmapAlignment": "无",
+        "streakDays": 0
       },
       {
         "key": "ev:静音车厢__静音车厢打掼蛋",
@@ -121749,7 +122128,7 @@
           "douyin:7713831190305754395"
         ],
         "firstSeen": "2026-12-03",
-        "lastSeen": "2026-12-05",
+        "lastSeen": "2026-12-06",
         "why": "【判断】P2——与静音车厢不文明行为主题共用举报/分流承载位，本卡仅为具象证据，不单独立项；唯一新增事实是「旋转座椅是否合规」的客服口径矛盾，属规则解释类信息缺口，可由票规 Agent 承接。\n【数据】证据 2 条，动量 new，firstSeen 2026-12-03，streakDays=1；样本为乘客在静音车厢打牌、客服三次回复矛盾的媒体报道，昨日判断已定为 P2，今日证据与动量未变，按铁律④继承。\n【为什么是现在】静音车厢治理依赖铁路局与乘务执行，携程无可操作抓手；但「旋转座椅规则」口径真空可作为票规 Agent（本周报未提供进展）的潜在地推语料，当前 sprint28 无对应需求，维持观察。",
         "productImplication": "【建议动作】不新建举报产品；把「旋转座椅/静音车厢行为边界」的客服口径矛盾整理为票规问答语料，暂存待票规 Agent 有排期时接入；短期内仅在静音车厢相关帮助页补充规则说明链接。\n【验证】观察帮助页静音车厢相关内容的访问量与客服同类工单量，若工单下降说明说明页有效。\n【边界】车厢行为管理由乘务与铁路局执行，携程不能介入现场处置、不能做乘客处罚；规则解释须以 12306 官方口径为准，不得自行裁定合规性。",
         "priority": "P2",
@@ -121759,26 +122138,19 @@
         "streakDays": 0
       },
       {
-        "key": "ev:学生票新规__学生票次数用完",
-        "theme": "学生票次数用完",
+        "key": "ev:乘车提示__高铁购买便宜水",
+        "theme": "高铁购买便宜水",
         "category": "event",
-        "sourceEventId": "学生票新规__学生票次数用完",
+        "sourceEventId": "乘车提示__高铁购买便宜水",
         "evidenceCount": 2,
-        "momentum": "rising",
-        "momentumDelta": "近7天2 vs 前23天1",
+        "momentum": "new",
+        "momentumDelta": "近7天2 vs 前23天0",
         "sampleNoteIds": [
-          "6b0c195f000000001802bcc2",
-          "douyin:7713941702226698587",
-          "douyin:7712425141112708790"
+          "6b10a2a10000000014023c03",
+          "douyin:7715667703234591590"
         ],
-        "firstSeen": "2026-12-03",
-        "lastSeen": "2026-12-05",
-        "why": "【判断】P1——「学生票次数用完/区间不符」是 12306 规则型痛点，规则不改但解释与试错成本压在用户身上，属「12306 做不好 × 核心用户高感知」交集；sprint28 #25 学生票 Agent 已排期，本信号是确定性最高的需求输入。\n【数据】证据 2 条，动量 rising（上升中），firstSeen 2026-12-03，streakDays=1；样本含「次数用完还能买学生低价票」攻略与学习通渠道讨论，搜索意图明确指向「次数用尽后的替代方案」，与昨日 P1 判断一致且动量由平转升。\n【为什么是现在】#25 已进 sprint 且在讨论是否接入行程规划能力，此刻补需求输入成本最低；12 月正值寒假前学生购票决策期，窗口仅一次，错过需等下一学年。",
-        "productImplication": "【建议动作】把信号整理为三条具体问题（剩余次数查询 / 优惠区间校验 / 次数用尽后替代方案推荐），作为 #25 学生票 Agent 的首批语料与订前校验提示场景；只做提示与引导，不做规则突破。\n【验证】在 #25 灰度人群中观察「学生票订前放弃率」与「学生票次数类客服工单量」，两周对比一次，下降即验证有效。\n【边界】学生票规则由铁路局制定，携程不能改规则；次数与资质校验依赖 12306 接口返回，受接口能力与风控约束；产品形态只能是「提示 + 引导 + 替代推荐」，不能「代改」或「绕过」。",
-        "priority": "P1",
-        "basedOnExistingCapability": true,
-        "roadmapAlignment": "AI Agent 三条线（学生票 Agent，sprint28 #25）",
-        "valueUse": "V2",
+        "firstSeen": "2026-12-04",
+        "lastSeen": "2026-12-06",
         "streakDays": 0
       },
       {
@@ -121794,12 +122166,12 @@
           "6b0fe802000000002803860e"
         ],
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-04",
-        "streakDays": 0,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——日本 JR 车站刑事案件属境外公共安全事件，与携程火车票（国内铁路出票）业务无直接迁移路径，也不涉及 12306 规则或竞品动作，属噪音型信号，仅作舆情背景记录。\n【数据】证据 2 条，动量 new，firstSeen 2026-12-04，streakDays=1；样本为中国籍男子在日本推人致死的新闻与室友发声，讨论焦点在事件本身与身份，不含购票/出行服务诉求。\n【为什么是现在】事件刚发生、情绪性传播为主，但与国内火车票链路无交集；携程侧无日本铁路票务承载位，此刻做任何产品动作都缺乏落点，按「无迁移路径 → 降级」处理。",
         "productImplication": "【建议动作】不做产品动作；如需应对，仅在境外出行相关安全提示内容中作为素材参考，不进入火车票链路。\n【验证】不适用产品验证；仅观察该话题是否延伸出「境外铁路出行安全」相关诉求，若出现再评估是否纳入境外出行内容。\n【边界】境外铁路票务与安全事件处置不在携程火车票业务范围；涉及刑事案件信息不得二次加工传播，避免合规与舆情风险。",
         "priority": "Observing",
-        "roadmapAlignment": "无"
+        "roadmapAlignment": "无",
+        "streakDays": 0
       },
       {
         "key": "ev:静音车厢__12306新增不分配选项",
@@ -121814,12 +122186,12 @@
           "douyin:7715006681133911311"
         ],
         "firstSeen": "2026-12-05",
-        "lastSeen": "2026-12-05",
-        "streakDays": 0,
+        "lastSeen": "2026-12-06",
         "why": "【判断】P2——12306 已亲自下场做静音车厢「不分配」选项，这条信号的自变量已从「携程能不能做差异化」变成「12306 已补齐，只剩跟随」，本质是竞品功能上线型噪音，不是差异化机会。\n【数据】证据 2 条，动量 new（近 7 天 2 条 vs 前 7 天 0 条），firstSeen 2026-12-05，首次出现，尚未越过「待观察」阈值；样本以央视网评等媒体评论为主，用户侧吐槽占比低，声量强度不足以支撑做结论。\n【为什么是现在】按 5.0 竞品原则，12306 已上线信号指向的功能应立即降为 P2 或 Observing；本周窗口内该选项刚上线，携程若跟进只能是「跟 12306 同一个开关」，无法形成用户可感知的代差，且选座类能力受 B1 线下代售点出票约束，做深也做不动。",
         "productImplication": "【建议动作】不新建「静音车厢偏好」产品，只做存量承接：在选座/席位偏好页确认 12306「不分配静音车厢」字段回传是否可读取，可读则做成一行只读展示（对齐 sprint28 #37「智慧座席名称规则优化（合规）」的席位展示口径），不可读则不做。\n【验证】若上线只读展示，观察席位选择页跳出率与静音车厢相关客服工单量，两个出票周期内无改善即回滚。\n【边界】特殊席位分配强依赖线下代售点出票能力与 12306 席位池规则（B1），携程不能干预锁座逻辑；12306 已上线意味着差异化窗口消失，不做优先级投入，需与业务团队确认是否只做展示层合规对齐。",
         "priority": "P2",
-        "roadmapAlignment": "无（12306 已上线，差异化窗口消失；仅可对齐 sprint28 #37 席位展示口径）"
+        "roadmapAlignment": "无（12306 已上线，差异化窗口消失；仅可对齐 sprint28 #37 席位展示口径）",
+        "streakDays": 0
       },
       {
         "key": "ev:乘车提示__高铁熊孩子踹座椅",
@@ -121835,7 +122207,7 @@
           "6b0f7e750000000032012a06"
         ],
         "firstSeen": "2026-09-16",
-        "lastSeen": "2026-12-05",
+        "lastSeen": "2026-12-06",
         "why": "【判断】P2——维持昨日结论：不立新需求，本卡价值是把「熊孩子踹座椅」作为 sprint28 #10「候补含儿童票不同车厢提示」的社媒佐证；真正能解的是分车厢结构性成因，而不是购票侧再加一个提示。\n【数据】证据 1 条，动量 new，firstSeen 2026-09-16（长期老话题），近 7 天新增仅 1 条，streakDays 未跨阈值，样本是带娃冲突与熊孩子踢椅背的情绪型内容，非明确购票痛点。\n【为什么是现在】#10 正在 sprint28 窗口内（12.3–12.30），儿童票不同车厢提示即将落地，此刻把社媒口径整理成需求佐证成本最低；但信号本身无升级迹象，动量与证据数相较昨日无实质变化，判断结论直接继承。",
         "productImplication": "【建议动作】不新立需求。把本卡 3 条样本浓缩为一句用户语言，作为 sprint28 #10「候补含儿童票不同车厢提示」的文案与提示时机参考（下单页 vs 支付后），非新增排期。\n【验证】#10 上线后观察含儿童票订单的「同车厢诉求」客服工单量与订单退改率，与灰度前两周期对比，工单下降即验证提示有效。\n【边界】家庭分车厢的根因在铁路座位分配与运力，携程无法干预锁座（三层约束第 3 条）；产品形态只能是「订前提示 + 换座引导」，不能承诺「保证同车厢」；冲突类内容属社会情绪，不纳入购票链路做运营。",
         "priority": "P2",
@@ -121868,28 +122240,6 @@
         "streakDays": 1
       },
       {
-        "key": "ev:乘车提示__东北人火车卧铺标配",
-        "theme": "东北人火车卧铺标配",
-        "category": "event",
-        "sourceEventId": "乘车提示__东北人火车卧铺标配",
-        "evidenceCount": 1,
-        "momentum": "new",
-        "momentumDelta": "近7天1 vs 前23天0",
-        "sampleNoteIds": [
-          "6a96a543000000000b0014c5",
-          "douyin:7713535122918456418"
-        ],
-        "firstSeen": "2026-09-21",
-        "lastSeen": "2026-12-05",
-        "why": "【判断】Observing——维持昨日判断：卧铺装备/饮食文化分享属纯内容情绪型信号，无购票侧产品落点，维持观察档；若要找落点只能对接 C1 内容能力，但目前未打通到火车票场景。\n【数据】证据 1 条，动量 new，firstSeen 2026-09-21，最近一次 12-04，近 7 天 1 条、前 23 天 0 条，属低强度偶发复现，streakDays 未跨阈值，样本为东北火车饮食与装备分享，纯情绪型。\n【为什么是现在】信号与昨日相比动量、证据数均无变化，判断直接继承；当前 sprint28 无内容嵌入购票的相关排期（C1 未打通），此刻升级缺少承接位，只能先观察是否有二次复现。",
-        "productImplication": "【建议动作】不排期。仅在内容侧做低成本试水备案：若后续 C1「高铁好物/目的地攻略」嵌入购票页立项，可把本卡作为「车厢场景内容」的候选素材类型（地方饮食/长途装备）入库，不单独建需求。\n【验证】不设验证指标；重新评估条件为：同主题 14 天内再出现 ≥2 条、或 C1 内容嵌入正式排期，二者任一触发再升级评估。\n【边界】不作为购票链路功能需求；不得据此做地域性人群运营标签（合规风险）；内容若进产品需过审，涉及食品/装备推荐需与业务团队确认是否在边界内。",
-        "priority": "Observing",
-        "basedOnExistingCapability": "partial",
-        "roadmapAlignment": "无（C1 内容能力未打通到火车票场景，sprint28 未排期）",
-        "valueUse": "V3",
-        "streakDays": 0
-      },
-      {
         "key": "th:female_safety_and_space",
         "theme": "女性专属与出行安全",
         "category": "theme",
@@ -121898,116 +122248,113 @@
         "momentumDelta": "信号笔记 近7天0 vs 前23天0",
         "sampleNoteIds": [
           "6ab4d8bc000000001402f50a",
-          "6ab538b9000000001c01cbaf",
-          "6ae60911000000002501cca9",
-          "6adc3889000000002a01307e",
-          "6ae6ed67000000000703998a"
+          "6ab538b9000000001c01cbaf"
         ],
         "firstSeen": "2026-09-30",
-        "lastSeen": "2026-12-03",
-        "streakDays": 1,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——维持降级结论：铁路已自行推出女性专属包房，「12306 空白」前提不成立，差异化空间收窄；本主题剩余诉求（站车安全、二手烟）落点在铁路执法与站车管理，不在购票侧。\n【数据】证据 0 条，动量 stable，firstSeen 2026-09-30，近 7 天 0 条、前 23 天 0 条，主题热度 0，streakDays=0；存量样本为绿皮车女性专属包房与高铁站安全诉讼，无新增信号。\n【为什么是现在】满足「evidenceCount 归零 + 连续无新增」的降级触发条件；且 12306/铁路侧已自行落地对应供给，按 5.0 竞品原则差异化窗口已关闭，本期无 sprint 需求可挂载，维持观察并下调关注权重。",
         "productImplication": "【建议动作】不排期、不做功能。仅做一件事：若后续出现「女性包厢/女性车厢」供给上线，在席位展示层同步可售标签即可，对齐 sprint28 #37 席位名称与展示合规口径，不新建能力。\n【验证】不设验证指标；重新评估条件为：12306 女性包厢进入可售且携程未同步展示（出现用户投诉/搜索无结果），触发一次跟进评估。\n【边界】专属包厢供给由铁路局决定并分配，携程不能干预锁座与定价（三层约束第 3 条）；不得做性别维度的座位推荐算法（合规与公平性风险），需与业务团队确认是否在边界内。",
         "priority": "Observing",
         "basedOnExistingCapability": "partial",
         "roadmapAlignment": "无",
-        "valueUse": "V1"
+        "valueUse": "V1",
+        "streakDays": 0
       },
       {
         "key": "th:railway_smoking_and_safety",
         "theme": "吸烟风险与禁烟争议",
         "category": "theme",
-        "evidenceCount": 2,
+        "evidenceCount": 3,
         "momentum": "fading",
-        "momentumDelta": "信号笔记 近7天0 vs 前23天2",
+        "momentumDelta": "信号笔记 近7天0 vs 前23天3",
         "sampleNoteIds": [
           "6afa526d0000000009022cfa",
           "6ae60911000000002501cca9",
+          "6af41a0e0000000023011afe",
           "6af561a10000000016019024",
-          "6adc3889000000002a01307e",
-          "6ae6ed67000000000703998a"
+          "6adc3889000000002a01307e"
         ],
         "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-03",
-        "streakDays": 1,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——维持观察并下调关注权重：禁烟诉求真实，但可动空间在铁路执法与站车管理，不在购票侧；动量已转 fading，不构成产品投入理由。\n【数据】证据 2 条（窗口内存量），动量 fading，firstSeen 2026-11-19，近 7 天 0 条、前 23 天 2 条，主题热度 2，streakDays=0，已满足「连续 fading 降级」条件；样本为乘客吐槽与 12306 回应，无新增发酵。\n【为什么是现在】信号动量持续走弱且无新增，判断继承昨日；本周周报未提供 12306 在禁烟执法侧的新动作，无窗口变化；sprint28 无对应排期，升级缺少承接位。",
         "productImplication": "【建议动作】不排期。仅在投诉/客服知识库层面保留一条「车厢吸烟投诉」的转办口径（引导至 12306 客服与列车工作人员），属运营话术维护，不涉及产品开发。\n【验证】观察该主题客服工单转办后回访满意度，无改善也不升级为产品需求；重新评估条件为：出现 12306 禁烟规则变更或车厢管理新政策，触发一次政策跟踪。\n【边界】车厢禁烟属铁路执法与站车管理范畴，携程无处置权；不得在购票链路做「吸烟车厢/无烟车厢」筛选项（供给不存在，属虚假能力）；相关内容运营涉及公共卫生议题，需与业务团队确认是否在边界内。",
         "priority": "Observing",
         "basedOnExistingCapability": true,
         "roadmapAlignment": "无",
-        "valueUse": "V1"
-      },
-      {
-        "key": "th:cabin_uncivilized_behavior",
-        "theme": "车厢不文明行为曝光",
-        "category": "theme",
-        "evidenceCount": 1,
-        "momentum": "new",
-        "momentumDelta": "信号笔记 近7天1 vs 前23天0",
-        "sampleNoteIds": [
-          "6abce9b9000000000a025897",
-          "6acf9d26000000000200fab4",
-          "6b0cc3640000000018038e9e",
-          "6acedccf000000001500202e",
-          "6aceddfa000000000a026b7f"
-        ],
-        "firstSeen": "2026-10-16",
-        "lastSeen": "2026-12-03",
-        "streakDays": 1,
-        "why": "【判断】Observing——车厢不文明行为属公共秩序类社会话题，处置权在铁路公安与 12306，携程既无干预权限也无差异化产品落点，只能停留在内容/提示层，不足以支撑排期。\n【数据】证据 1 条，动量 new，近 7 天 1 条 / 前 23 天 0 条，firstSeen 2026-10-16，streakDays 不足 3，样本为官方通报类事件（脱裤排便、静音车厢打牌），属围观型传播而非用户痛点吐槽。\n【为什么是现在】本周周报未提供 12306 或同程在车厢秩序管理上的新增动作，无窗口压力；信号与 sprint28 的抢票、省钱票、NPS、Agent 四条主线均无交集，此刻投入产出比最低。",
-        "productImplication": "【建议动作】不做产品动作。若后续要接，唯一可行落点是购票页/订单页的「静音车厢选择提示 + 乘车文明公约」轻文案位，挂靠 B1 选座能力（partial），且需等选座代售点约束解除后再评估。\n【验证】不设指标——当前不进入验证流程。若未来升级，验证口径为「静音车厢选择点击率」与「车厢纠纷类客服工单量」，两周对比。\n【边界】车厢秩序处置权归铁路公安与 12306，携程不能做举报、拉黑、座位强制调换类功能；静音车厢选择受线下代售点出票能力约束，非纯产品可解，涉及即降级。",
-        "priority": "Observing",
-        "basedOnExistingCapability": true,
-        "roadmapAlignment": "无",
-        "valueUse": "V2"
+        "valueUse": "V1",
+        "streakDays": 0
       },
       {
         "key": "th:cabin_noise_and_children",
         "theme": "车厢噪音与带娃冲突",
         "category": "theme",
-        "evidenceCount": 0,
-        "momentum": "stable",
-        "momentumDelta": "信号笔记 近7天0 vs 前23天0",
+        "evidenceCount": 3,
+        "momentum": "new",
+        "momentumDelta": "信号笔记 近7天3 vs 前23天0",
         "sampleNoteIds": [
           "6ae82a4b000000001a0208e6",
           "6ae6f7fd000000000602cb08",
           "6acedccf000000001500202e",
           "6aceddfa000000000a026b7f",
-          "6a9beedb000000001203d405"
+          "6b0cc3640000000018038e9e"
         ],
         "firstSeen": "2026-08-17",
-        "lastSeen": "2026-12-03",
-        "streakDays": 1,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——主题本体已连续休眠（evidenceCount=0），痛点由具体事件卡承接，且噪音/带娃冲突本质仍是车厢秩序问题，产品侧只能做到「选座规避」这一层，与 sprint28 智慧票量主线仅弱相关，维持观察。\n【数据】证据 0 条，动量 stable，近 7 天 0 条 / 前 7 天 0 条，firstSeen 2026-08-17，已连续多个周期无新增，符合降级阈值中的「evidenceCount 归零」。\n【为什么是现在】sprint28 中与选座相关的仅 #37 智慧座席名称规则优化（合规向），不承接噪音规避诉求；12306 与同程本周无新增动作，无窗口收窄压力，无重写判断的业务上下文变化。",
         "productImplication": "【建议动作】不做独立动作，仅在 B1 选座能力迭代时把「静音车厢/亲子座偏好」作为选座偏好标签之一合并考虑，不单独立项。\n【验证】若合并进选座迭代，验证口径为「静音车厢选择率」与「带娃用户选座完成率」，按周观察，不看单日。\n【边界】静音车厢、亲子座的实际可选范围强依赖线下代售点出票能力（B1 partial），产品只能做偏好表达与提示，不能承诺一定选到；车厢噪音本身不可干预。",
         "priority": "Observing",
         "basedOnExistingCapability": "partial",
         "roadmapAlignment": "无",
-        "valueUse": "V3"
+        "valueUse": "V3",
+        "streakDays": 0
       },
       {
         "key": "th:railway_rules_and_hacks",
         "theme": "票务规则与出行避坑",
         "category": "theme",
-        "evidenceCount": 2,
-        "momentum": "stable",
-        "momentumDelta": "信号笔记 近7天1 vs 前23天1",
+        "evidenceCount": 3,
+        "momentum": "fading",
+        "momentumDelta": "信号笔记 近7天1 vs 前23天2",
         "sampleNoteIds": [
           "6b0c195f000000001802bcc2",
           "6aa51c64000000002700a0b9",
-          "6ab92362000000001803bef7",
-          "6ab90b29000000000a0254fa",
-          "6ae9a89d000000000301787d"
+          "6aedcd2c000000000b033a12",
+          "6ab6182600000000150117aa",
+          "6ac234ca000000001203f53e"
         ],
         "firstSeen": "2026-08-17",
-        "lastSeen": "2026-12-03",
+        "lastSeen": "2026-12-06",
         "why": "【判断】P1——票务规则解释与避坑属「12306 规则复杂 × 核心用户高感知 × 12306 做不好解释」的三重交集，且与学生票 Agent 共用规则语料，是本周期确定性最高、成本最低的差异化输入，维持 P1。\n【数据】证据 2 条，动量 stable，近 7 天 1 条 / 前 23 天 1 条，firstSeen 2026-08-17，streakDays 已跨阈值；样本覆盖学生票次数、亲子订票划算度、查票规则，均为可直接产品化的规则型问题。\n【为什么是现在】sprint28 #25「火车智能体 Agent 拓展学生票能力」已排期，票规 Agent 是其天然语料供给方，此刻补需求输入边际成本最低；12 月为寒假前学生与亲子出行决策期，规则解释需求集中爆发，窗口只有一次。",
         "productImplication": "【建议动作】把信号整理成 3 类规则问答对（学生票次数与区间校验 / 亲子票种组合与划算度 / 查票与验票规则），作为 #25 学生票 Agent 与票规 Agent 的语料输入；落点在购票流程内的订前提示与智能问答，不做独立规则百科页。\n【验证】在 #25 灰度人群中观察「规则类问题转人工客服率」「购票流程中途放弃率」，两周对比一次，下降即验证有效。\n【边界】票务规则由铁路局制定，携程不能改规则、不能做变通解释；规则数据依赖 12306 接口返回，受接口能力与风控约束，产品形态限于「解释 + 提示 + 替代方案推荐」。",
         "priority": "P1",
         "basedOnExistingCapability": true,
         "roadmapAlignment": "AI Agent 三条线（学生票 Agent，sprint28 #25）",
         "valueUse": "V2",
-        "streakDays": 1
+        "streakDays": 0
+      },
+      {
+        "key": "th:cabin_uncivilized_behavior",
+        "theme": "车厢不文明行为曝光",
+        "category": "theme",
+        "evidenceCount": 0,
+        "momentum": "stable",
+        "momentumDelta": "信号笔记 近7天0 vs 前23天0",
+        "sampleNoteIds": [
+          "6acf111b000000000b0054e3",
+          "6acf9d26000000000200fab4",
+          "6acedccf000000001500202e",
+          "6aceddfa000000000a026b7f",
+          "6abce9b9000000000a025897"
+        ],
+        "firstSeen": "2026-10-16",
+        "lastSeen": "2026-12-06",
+        "why": "【判断】Observing——车厢不文明行为属公共秩序类社会话题，处置权在铁路公安与 12306，携程既无干预权限也无差异化产品落点，只能停留在内容/提示层，不足以支撑排期。\n【数据】证据 1 条，动量 new，近 7 天 1 条 / 前 23 天 0 条，firstSeen 2026-10-16，streakDays 不足 3，样本为官方通报类事件（脱裤排便、静音车厢打牌），属围观型传播而非用户痛点吐槽。\n【为什么是现在】本周周报未提供 12306 或同程在车厢秩序管理上的新增动作，无窗口压力；信号与 sprint28 的抢票、省钱票、NPS、Agent 四条主线均无交集，此刻投入产出比最低。",
+        "productImplication": "【建议动作】不做产品动作。若后续要接，唯一可行落点是购票页/订单页的「静音车厢选择提示 + 乘车文明公约」轻文案位，挂靠 B1 选座能力（partial），且需等选座代售点约束解除后再评估。\n【验证】不设指标——当前不进入验证流程。若未来升级，验证口径为「静音车厢选择点击率」与「车厢纠纷类客服工单量」，两周对比。\n【边界】车厢秩序处置权归铁路公安与 12306，携程不能做举报、拉黑、座位强制调换类功能；静音车厢选择受线下代售点出票能力约束，非纯产品可解，涉及即降级。",
+        "priority": "Observing",
+        "basedOnExistingCapability": true,
+        "roadmapAlignment": "无",
+        "valueUse": "V2",
+        "streakDays": 0
       },
       {
         "key": "th:railway_safety_and_incident",
@@ -122018,20 +122365,20 @@
         "momentumDelta": "信号笔记 近7天1 vs 前23天3",
         "sampleNoteIds": [
           "6b0509a90000000022038d7b",
-          "douyin:7712332497668803840",
           "douyin:7712049562432671019",
+          "douyin:7712332497668803840",
           "6ab4edd20000000012038513",
-          "6af2d4ba000000002b03a34e"
+          "6b0bb7d6000000001c033eec"
         ],
         "firstSeen": "2026-10-16",
-        "lastSeen": "2026-12-03",
-        "streakDays": 1,
+        "lastSeen": "2026-12-06",
         "why": "【判断】Observing——动量 fading，列车安全事件与应急科普有传播力但无产品落点，属长期社会话题而非新增爆点，维持观察不排期；与昨日判断一致，无变化理由。\n【数据】证据 4 条，动量 fading，近 7 天 1 条 / 前 23 天 3 条，firstSeen 2026-10-16，streakDays=0；样本均为列车长救人、拦停冲轨乘客等媒体型事件，非用户出行决策相关反馈。\n【为什么是现在】12306 与同程本周无安全类功能或政策发布，无窗口变化；sprint28 的 NPS、抢票、省钱票、Agent 四条主线均不承接安全科普，且安全事件处置非携程可干预范围，无时效性压力。",
         "productImplication": "【建议动作】不做产品动作。若未来需承接，唯一可行落点是订单完成页/行程页的「乘车安全须知」内容位，挂靠 C1 内容能力（未打通），优先级低于高铁好物与目的地攻略等内容方向。\n【验证】不设指标——当前不进入验证流程。若未来升级，验证口径为「安全须知曝光点击率」与「安检/乘车类客服工单量」。\n【边界】列车安全事件处置与应急科普归铁路部门与 12306，携程不能做事件响应、救援信息发布类功能；涉及内容仅限静态科普，不得做事件跟进或舆论引导。",
         "priority": "Observing",
         "basedOnExistingCapability": true,
         "roadmapAlignment": "无",
-        "valueUse": "V2"
+        "valueUse": "V2",
+        "streakDays": 0
       }
     ],
     "generatedAt": "2026-12-05 09:32:08",
@@ -150639,6 +150986,369 @@
             "valueUse": "V2"
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "cards": [
+          {
+            "key": "ev:票务新规__商务座起步价100千米",
+            "theme": "商务座起步价100千米",
+            "category": "event",
+            "sourceEventId": "票务新规__商务座起步价100千米",
+            "evidenceCount": 5,
+            "momentum": "new",
+            "momentumDelta": "近7天5 vs 前23天0",
+            "sampleNoteIds": [
+              "douyin:7715068891218578723",
+              "douyin:7715045840804683450",
+              "douyin:7715243195960970511",
+              "douyin:7715283107410565110",
+              "douyin:7714958175073586483"
+            ],
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P1——铁路客运价格规则调整（商务座起步价按100千米计）属政策类变化，短期直接抬升短途商务座票价，社媒已有「短途蹭饭商务座成历史」的吐槽声量，对携程是「用户比价/退改/替代方案咨询」需求上升的窗口，但携程无法干预定价，只能做信息透明与替代推荐，故 P1 而非 P0。\n【数据】证据 5 条，动量 new，firstSeen 2026-12-04，为首次出现；样本含极目新闻对《铁路客运价格规则》更新的报道与「高铁商务座涨价离谱」类情绪表达，政策刚生效、讨论仍在发酵，streakDays=1，样本方向明确但深度不足。\n【为什么是现在】价格规则刚更新即引发媒体+社媒双线传播，短途商务座用户（含部分核心短途出行者）会在购票决策时遇到价格跳变，此刻在购票页补「价格变动说明 + 替代舱位/车次推荐」成本最低、感知最强；周报本周未提供 12306 或同程对该规则的额外动作。",
+            "productImplication": "【建议动作】在购票列表页/详情页对商务座短途行程增加「起步价规则提示」轻量文案（对齐 sprint28 #33 费用明细入口位置调整的信息透明思路），并在价格对比模块挂「同行程二等座/一等座」替代推荐；不改价、不做商务座专属产品。\n【验证】灰度对比商务座短途行程的「详情页跳出率」与「舱位切换率」，观察两周；若跳出率下降且切换率上升，说明信息补齐有效。\n【边界】票价规则由铁路局制定，携程不可改价、不可干预锁座；仅能做信息展示与替代引导，规则解释口径需与 12306 官网一致，避免合规风险；商务座专属权益不在 sprint28 范围内。",
+            "priority": "P1",
+            "roadmapAlignment": "NPS/体验（sprint28 #33 费用明细入口位置调整）",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:学生票新规__学生票次数用完",
+            "theme": "学生票次数用完",
+            "category": "event",
+            "sourceEventId": "学生票新规__学生票次数用完",
+            "evidenceCount": 3,
+            "momentum": "rising",
+            "momentumDelta": "近7天3 vs 前23天1",
+            "sampleNoteIds": [
+              "6b0c195f000000001802bcc2",
+              "douyin:7713941702226698587",
+              "douyin:7712425141112708790",
+              "douyin:7714644973656780260"
+            ],
+            "firstSeen": "2026-12-03",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P1——「学生票次数用完/区间不符」是 12306 规则型痛点，规则不改但解释与试错成本压在用户身上，属「12306 做不好 × 核心用户高感知」交集；sprint28 #25 学生票 Agent 已排期，本信号是确定性最高的需求输入。\n【数据】证据 2 条，动量 rising（上升中），firstSeen 2026-12-03，streakDays=1；样本含「次数用完还能买学生低价票」攻略与学习通渠道讨论，搜索意图明确指向「次数用尽后的替代方案」，与昨日 P1 判断一致且动量由平转升。\n【为什么是现在】#25 已进 sprint 且在讨论是否接入行程规划能力，此刻补需求输入成本最低；12 月正值寒假前学生购票决策期，窗口仅一次，错过需等下一学年。",
+            "productImplication": "【建议动作】把信号整理为三条具体问题（剩余次数查询 / 优惠区间校验 / 次数用尽后替代方案推荐），作为 #25 学生票 Agent 的首批语料与订前校验提示场景；只做提示与引导，不做规则突破。\n【验证】在 #25 灰度人群中观察「学生票订前放弃率」与「学生票次数类客服工单量」，两周对比一次，下降即验证有效。\n【边界】学生票规则由铁路局制定，携程不能改规则；次数与资质校验依赖 12306 接口返回，受接口能力与风控约束；产品形态只能是「提示 + 引导 + 替代推荐」，不能「代改」或「绕过」。",
+            "priority": "P1",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "AI Agent 三条线（学生票 Agent，sprint28 #25）",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:静音车厢__12306请勿分配静音车厢",
+            "theme": "12306请勿分配静音车厢",
+            "category": "event",
+            "sourceEventId": "静音车厢__12306请勿分配静音车厢",
+            "evidenceCount": 3,
+            "momentum": "new",
+            "momentumDelta": "近7天3 vs 前23天0",
+            "sampleNoteIds": [
+              "douyin:7714622367125420281",
+              "douyin:7714655839282301157",
+              "douyin:7714674151188876587"
+            ],
+            "firstSeen": "2026-12-03",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P2——12306 已于 12-01 上线「请不要为我分配静音车厢」反向选项，静音偏好被官方直接覆盖，差异化窗口消失，按铁律「12306 已上线 → 降级」执行；本卡价值退化为「偏好能力已被官方满足」的确认信号，不再单独立项。\n【数据】证据 3 条，动量 new，firstSeen 2026-12-03，streakDays=1；样本为 12306 新功能上线及媒体报道，昨日判断已定为 P2，今日动量与证据数未变，按铁律④继承结论、仅确认不升级。\n【为什么是现在】12306 反向选项上线后，携程侧「静音车厢偏好」若继续作为差异化卖点将失去说服力；当前 sprint28 无静音偏好相关需求，强行排期会挤占 NPS/收益主线资源，故维持 P2 观察。",
+            "productImplication": "【建议动作】不新建静音偏好产品；仅在选座/偏好设置的既有位置（能力地图 B1 选座模块）同步支持「不分配静音车厢」选项的透传展示，保持与 12306 口径一致，避免用户困惑。\n【验证】观察偏好设置页该选项的曝光点击率与客服相关咨询量，若咨询量无上升则说明透传已够用，无需追加投入。\n【边界】静音车厢分配规则与席位由铁路局与 12306 控制，携程只能透传偏好、不能保证分配结果；特殊选座本身受线下代售点出票能力约束（B1），不做结果承诺。",
+            "priority": "P2",
+            "basedOnExistingCapability": "partial",
+            "roadmapAlignment": "无",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:乘车提示__高铁沉浸式化妆",
+            "theme": "高铁沉浸式化妆",
+            "category": "event",
+            "sourceEventId": "乘车提示__高铁沉浸式化妆",
+            "evidenceCount": 2,
+            "momentum": "fading",
+            "momentumDelta": "近7天2 vs 前23天8",
+            "sampleNoteIds": [
+              "6a9eb0350000000028035592",
+              "6a9a9fed00000000110348bd",
+              "6a9fae13000000002b02718c",
+              "6aa3caab000000002802bf1d",
+              "6a997605000000002b000d1a"
+            ],
+            "firstSeen": "2026-09-10",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——「高铁沉浸式化妆」是内容型兴趣话题，属 V3 营销指路类，不指向购票转化或体验断点，与核心用户「快准不折腾」诉求关联弱；且动量已 fading，无升级依据。\n【数据】证据 2 条，动量 fading，firstSeen 2026-09-10（已持续近三个月），streakDays 未达阈值，样本为短视频化妆内容，属长尾兴趣内容而非痛点信号。\n【为什么是现在】该话题已过峰、动量下行，且 sprint28 无内容侧排期（C1 内容能力尚未打通到火车票场景），此刻立项无落地承载位；仅可留作未来「车厢场景内容」的素材参考。",
+            "productImplication": "【建议动作】不单独立项；将「高铁化妆/车厢场景」作为未来 C1 内容能力（购票页嵌「车厢场景」内容）的候选素材标签存档，待内容能力打通后再评估。\n【验证】若后续上线车厢场景内容模块，观察该类内容的曝光-点击率是否高于均值，再决定是否加投。\n【边界】C1 内容能力当前未打通到火车票链路，无排期承载；不可为单一兴趣话题改动购票主流程；涉及用户出镜内容需注意肖像与合规审核。",
+            "priority": "Observing",
+            "roadmapAlignment": "无",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:静音车厢__静音车厢打掼蛋",
+            "theme": "静音车厢打掼蛋",
+            "category": "event",
+            "sourceEventId": "静音车厢__静音车厢打掼蛋",
+            "evidenceCount": 2,
+            "momentum": "new",
+            "momentumDelta": "近7天2 vs 前23天0",
+            "sampleNoteIds": [
+              "6b0cc3640000000018038e9e",
+              "douyin:7713831190305754395"
+            ],
+            "firstSeen": "2026-12-03",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P2——与静音车厢不文明行为主题共用举报/分流承载位，本卡仅为具象证据，不单独立项；唯一新增事实是「旋转座椅是否合规」的客服口径矛盾，属规则解释类信息缺口，可由票规 Agent 承接。\n【数据】证据 2 条，动量 new，firstSeen 2026-12-03，streakDays=1；样本为乘客在静音车厢打牌、客服三次回复矛盾的媒体报道，昨日判断已定为 P2，今日证据与动量未变，按铁律④继承。\n【为什么是现在】静音车厢治理依赖铁路局与乘务执行，携程无可操作抓手；但「旋转座椅规则」口径真空可作为票规 Agent（本周报未提供进展）的潜在地推语料，当前 sprint28 无对应需求，维持观察。",
+            "productImplication": "【建议动作】不新建举报产品；把「旋转座椅/静音车厢行为边界」的客服口径矛盾整理为票规问答语料，暂存待票规 Agent 有排期时接入；短期内仅在静音车厢相关帮助页补充规则说明链接。\n【验证】观察帮助页静音车厢相关内容的访问量与客服同类工单量，若工单下降说明说明页有效。\n【边界】车厢行为管理由乘务与铁路局执行，携程不能介入现场处置、不能做乘客处罚；规则解释须以 12306 官方口径为准，不得自行裁定合规性。",
+            "priority": "P2",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "无",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:乘车提示__高铁购买便宜水",
+            "theme": "高铁购买便宜水",
+            "category": "event",
+            "sourceEventId": "乘车提示__高铁购买便宜水",
+            "evidenceCount": 2,
+            "momentum": "new",
+            "momentumDelta": "近7天2 vs 前23天0",
+            "sampleNoteIds": [
+              "6b10a2a10000000014023c03",
+              "douyin:7715667703234591590"
+            ],
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-06",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:其他__日本JR马喰町站推人事件",
+            "theme": "日本JR马喰町站推人事件",
+            "category": "event",
+            "sourceEventId": "其他__日本JR马喰町站推人事件",
+            "evidenceCount": 2,
+            "momentum": "new",
+            "momentumDelta": "近7天2 vs 前23天0",
+            "sampleNoteIds": [
+              "6b0eafa3000000002c016fdc",
+              "6b0fe802000000002803860e"
+            ],
+            "firstSeen": "2026-12-04",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——日本 JR 车站刑事案件属境外公共安全事件，与携程火车票（国内铁路出票）业务无直接迁移路径，也不涉及 12306 规则或竞品动作，属噪音型信号，仅作舆情背景记录。\n【数据】证据 2 条，动量 new，firstSeen 2026-12-04，streakDays=1；样本为中国籍男子在日本推人致死的新闻与室友发声，讨论焦点在事件本身与身份，不含购票/出行服务诉求。\n【为什么是现在】事件刚发生、情绪性传播为主，但与国内火车票链路无交集；携程侧无日本铁路票务承载位，此刻做任何产品动作都缺乏落点，按「无迁移路径 → 降级」处理。",
+            "productImplication": "【建议动作】不做产品动作；如需应对，仅在境外出行相关安全提示内容中作为素材参考，不进入火车票链路。\n【验证】不适用产品验证；仅观察该话题是否延伸出「境外铁路出行安全」相关诉求，若出现再评估是否纳入境外出行内容。\n【边界】境外铁路票务与安全事件处置不在携程火车票业务范围；涉及刑事案件信息不得二次加工传播，避免合规与舆情风险。",
+            "priority": "Observing",
+            "roadmapAlignment": "无",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:静音车厢__12306新增不分配选项",
+            "theme": "12306新增不分配选项",
+            "category": "event",
+            "sourceEventId": "静音车厢__12306新增不分配选项",
+            "evidenceCount": 2,
+            "momentum": "new",
+            "momentumDelta": "近7天2 vs 前23天0",
+            "sampleNoteIds": [
+              "6b10d593000000001100ee4f",
+              "douyin:7715006681133911311"
+            ],
+            "firstSeen": "2026-12-05",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P2——12306 已亲自下场做静音车厢「不分配」选项，这条信号的自变量已从「携程能不能做差异化」变成「12306 已补齐，只剩跟随」，本质是竞品功能上线型噪音，不是差异化机会。\n【数据】证据 2 条，动量 new（近 7 天 2 条 vs 前 7 天 0 条），firstSeen 2026-12-05，首次出现，尚未越过「待观察」阈值；样本以央视网评等媒体评论为主，用户侧吐槽占比低，声量强度不足以支撑做结论。\n【为什么是现在】按 5.0 竞品原则，12306 已上线信号指向的功能应立即降为 P2 或 Observing；本周窗口内该选项刚上线，携程若跟进只能是「跟 12306 同一个开关」，无法形成用户可感知的代差，且选座类能力受 B1 线下代售点出票约束，做深也做不动。",
+            "productImplication": "【建议动作】不新建「静音车厢偏好」产品，只做存量承接：在选座/席位偏好页确认 12306「不分配静音车厢」字段回传是否可读取，可读则做成一行只读展示（对齐 sprint28 #37「智慧座席名称规则优化（合规）」的席位展示口径），不可读则不做。\n【验证】若上线只读展示，观察席位选择页跳出率与静音车厢相关客服工单量，两个出票周期内无改善即回滚。\n【边界】特殊席位分配强依赖线下代售点出票能力与 12306 席位池规则（B1），携程不能干预锁座逻辑；12306 已上线意味着差异化窗口消失，不做优先级投入，需与业务团队确认是否只做展示层合规对齐。",
+            "priority": "P2",
+            "roadmapAlignment": "无（12306 已上线，差异化窗口消失；仅可对齐 sprint28 #37 席位展示口径）",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:乘车提示__高铁熊孩子踹座椅",
+            "theme": "高铁熊孩子踹座椅",
+            "category": "event",
+            "sourceEventId": "乘车提示__高铁熊孩子踹座椅",
+            "evidenceCount": 1,
+            "momentum": "new",
+            "momentumDelta": "近7天1 vs 前23天0",
+            "sampleNoteIds": [
+              "6a97e37e0000000011031db7",
+              "6ac8b7380000000012035c64",
+              "6b0f7e750000000032012a06"
+            ],
+            "firstSeen": "2026-09-16",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P2——维持昨日结论：不立新需求，本卡价值是把「熊孩子踹座椅」作为 sprint28 #10「候补含儿童票不同车厢提示」的社媒佐证；真正能解的是分车厢结构性成因，而不是购票侧再加一个提示。\n【数据】证据 1 条，动量 new，firstSeen 2026-09-16（长期老话题），近 7 天新增仅 1 条，streakDays 未跨阈值，样本是带娃冲突与熊孩子踢椅背的情绪型内容，非明确购票痛点。\n【为什么是现在】#10 正在 sprint28 窗口内（12.3–12.30），儿童票不同车厢提示即将落地，此刻把社媒口径整理成需求佐证成本最低；但信号本身无升级迹象，动量与证据数相较昨日无实质变化，判断结论直接继承。",
+            "productImplication": "【建议动作】不新立需求。把本卡 3 条样本浓缩为一句用户语言，作为 sprint28 #10「候补含儿童票不同车厢提示」的文案与提示时机参考（下单页 vs 支付后），非新增排期。\n【验证】#10 上线后观察含儿童票订单的「同车厢诉求」客服工单量与订单退改率，与灰度前两周期对比，工单下降即验证提示有效。\n【边界】家庭分车厢的根因在铁路座位分配与运力，携程无法干预锁座（三层约束第 3 条）；产品形态只能是「订前提示 + 换座引导」，不能承诺「保证同车厢」；冲突类内容属社会情绪，不纳入购票链路做运营。",
+            "priority": "P2",
+            "basedOnExistingCapability": "partial",
+            "roadmapAlignment": "抢票策略升级（sprint28 #10 候补含儿童票不同车厢提示）",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "ev:高铁安检__携带物品规定",
+            "theme": "携带物品规定",
+            "category": "event",
+            "sourceEventId": "高铁安检__携带物品规定",
+            "evidenceCount": 1,
+            "momentum": "stable",
+            "momentumDelta": "近7天1 vs 前23天1",
+            "sampleNoteIds": [
+              "6aaa1bfd000000000d025d78",
+              "6af477a00000000026027998",
+              "douyin:7714275325357657371"
+            ],
+            "firstSeen": "2026-09-17",
+            "lastSeen": "2026-12-04",
+            "why": "【判断】P2——维持昨日结论：建议赶春运前先落一条「按订单提醒」的安检提示，投入极小、用户损失真实，但非紧迫主战场；规则由铁路方制定，产品只能做提醒层。\n【数据】证据 1 条，动量 stable（长期稳定话题），firstSeen 2026-09-17，本期无新增，streakDays 持续但热度平稳；样本含打火机/喷雾/开封白酒三类真实被拦损失案例，痛点具体但规模有限。\n【为什么是现在】春运资产已在 sprint28 前置铺开（#7 春运日历、#8 春运早鸟往返、#14 元旦活动日历），安检提示挂进春运提醒链路边际成本最低；但信号动量未变、无 12306 或竞品相关新动作，判断结论继承昨日，仅补春运口径。",
+            "productImplication": "【建议动作】在订后提醒/行程通知链路加一条「按订单品类」的安检提示（如含酒类、喷雾、打火机相关品类触发），文案对齐铁路安检公开规定，挂在 A4「正晚点查询 + 主动推送」的推送通道上做场景扩展，不新建模块。\n【验证】观察带提示人群的「安检被拦/弃件」相关客服工单量与订后取消率，春运前后各看一个周期，工单下降即有效。\n【边界】安检规定由铁路局执行，携程不能改规则、不能承诺「可携带」；提示只能引用铁路公开条款并加免责说明，不得给出替代判断；品类识别依赖订单商品信息，用户未填则不触发。",
+            "priority": "P2",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "增长 & 新客（活动运营，sprint28 #7/#8/#14 春运日历与早鸟活动链路）",
+            "valueUse": "V2",
+            "streakDays": 1
+          },
+          {
+            "key": "th:female_safety_and_space",
+            "theme": "女性专属与出行安全",
+            "category": "theme",
+            "evidenceCount": 0,
+            "momentum": "stable",
+            "momentumDelta": "信号笔记 近7天0 vs 前23天0",
+            "sampleNoteIds": [
+              "6ab4d8bc000000001402f50a",
+              "6ab538b9000000001c01cbaf"
+            ],
+            "firstSeen": "2026-09-30",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——维持降级结论：铁路已自行推出女性专属包房，「12306 空白」前提不成立，差异化空间收窄；本主题剩余诉求（站车安全、二手烟）落点在铁路执法与站车管理，不在购票侧。\n【数据】证据 0 条，动量 stable，firstSeen 2026-09-30，近 7 天 0 条、前 23 天 0 条，主题热度 0，streakDays=0；存量样本为绿皮车女性专属包房与高铁站安全诉讼，无新增信号。\n【为什么是现在】满足「evidenceCount 归零 + 连续无新增」的降级触发条件；且 12306/铁路侧已自行落地对应供给，按 5.0 竞品原则差异化窗口已关闭，本期无 sprint 需求可挂载，维持观察并下调关注权重。",
+            "productImplication": "【建议动作】不排期、不做功能。仅做一件事：若后续出现「女性包厢/女性车厢」供给上线，在席位展示层同步可售标签即可，对齐 sprint28 #37 席位名称与展示合规口径，不新建能力。\n【验证】不设验证指标；重新评估条件为：12306 女性包厢进入可售且携程未同步展示（出现用户投诉/搜索无结果），触发一次跟进评估。\n【边界】专属包厢供给由铁路局决定并分配，携程不能干预锁座与定价（三层约束第 3 条）；不得做性别维度的座位推荐算法（合规与公平性风险），需与业务团队确认是否在边界内。",
+            "priority": "Observing",
+            "basedOnExistingCapability": "partial",
+            "roadmapAlignment": "无",
+            "valueUse": "V1",
+            "streakDays": 0
+          },
+          {
+            "key": "th:railway_smoking_and_safety",
+            "theme": "吸烟风险与禁烟争议",
+            "category": "theme",
+            "evidenceCount": 3,
+            "momentum": "fading",
+            "momentumDelta": "信号笔记 近7天0 vs 前23天3",
+            "sampleNoteIds": [
+              "6afa526d0000000009022cfa",
+              "6ae60911000000002501cca9",
+              "6af41a0e0000000023011afe",
+              "6af561a10000000016019024",
+              "6adc3889000000002a01307e"
+            ],
+            "firstSeen": "2026-11-19",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——维持观察并下调关注权重：禁烟诉求真实，但可动空间在铁路执法与站车管理，不在购票侧；动量已转 fading，不构成产品投入理由。\n【数据】证据 2 条（窗口内存量），动量 fading，firstSeen 2026-11-19，近 7 天 0 条、前 23 天 2 条，主题热度 2，streakDays=0，已满足「连续 fading 降级」条件；样本为乘客吐槽与 12306 回应，无新增发酵。\n【为什么是现在】信号动量持续走弱且无新增，判断继承昨日；本周周报未提供 12306 在禁烟执法侧的新动作，无窗口变化；sprint28 无对应排期，升级缺少承接位。",
+            "productImplication": "【建议动作】不排期。仅在投诉/客服知识库层面保留一条「车厢吸烟投诉」的转办口径（引导至 12306 客服与列车工作人员），属运营话术维护，不涉及产品开发。\n【验证】观察该主题客服工单转办后回访满意度，无改善也不升级为产品需求；重新评估条件为：出现 12306 禁烟规则变更或车厢管理新政策，触发一次政策跟踪。\n【边界】车厢禁烟属铁路执法与站车管理范畴，携程无处置权；不得在购票链路做「吸烟车厢/无烟车厢」筛选项（供给不存在，属虚假能力）；相关内容运营涉及公共卫生议题，需与业务团队确认是否在边界内。",
+            "priority": "Observing",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "无",
+            "valueUse": "V1",
+            "streakDays": 0
+          },
+          {
+            "key": "th:cabin_noise_and_children",
+            "theme": "车厢噪音与带娃冲突",
+            "category": "theme",
+            "evidenceCount": 3,
+            "momentum": "new",
+            "momentumDelta": "信号笔记 近7天3 vs 前23天0",
+            "sampleNoteIds": [
+              "6ae82a4b000000001a0208e6",
+              "6ae6f7fd000000000602cb08",
+              "6acedccf000000001500202e",
+              "6aceddfa000000000a026b7f",
+              "6b0cc3640000000018038e9e"
+            ],
+            "firstSeen": "2026-08-17",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——主题本体已连续休眠（evidenceCount=0），痛点由具体事件卡承接，且噪音/带娃冲突本质仍是车厢秩序问题，产品侧只能做到「选座规避」这一层，与 sprint28 智慧票量主线仅弱相关，维持观察。\n【数据】证据 0 条，动量 stable，近 7 天 0 条 / 前 7 天 0 条，firstSeen 2026-08-17，已连续多个周期无新增，符合降级阈值中的「evidenceCount 归零」。\n【为什么是现在】sprint28 中与选座相关的仅 #37 智慧座席名称规则优化（合规向），不承接噪音规避诉求；12306 与同程本周无新增动作，无窗口收窄压力，无重写判断的业务上下文变化。",
+            "productImplication": "【建议动作】不做独立动作，仅在 B1 选座能力迭代时把「静音车厢/亲子座偏好」作为选座偏好标签之一合并考虑，不单独立项。\n【验证】若合并进选座迭代，验证口径为「静音车厢选择率」与「带娃用户选座完成率」，按周观察，不看单日。\n【边界】静音车厢、亲子座的实际可选范围强依赖线下代售点出票能力（B1 partial），产品只能做偏好表达与提示，不能承诺一定选到；车厢噪音本身不可干预。",
+            "priority": "Observing",
+            "basedOnExistingCapability": "partial",
+            "roadmapAlignment": "无",
+            "valueUse": "V3",
+            "streakDays": 0
+          },
+          {
+            "key": "th:railway_rules_and_hacks",
+            "theme": "票务规则与出行避坑",
+            "category": "theme",
+            "evidenceCount": 3,
+            "momentum": "fading",
+            "momentumDelta": "信号笔记 近7天1 vs 前23天2",
+            "sampleNoteIds": [
+              "6b0c195f000000001802bcc2",
+              "6aa51c64000000002700a0b9",
+              "6aedcd2c000000000b033a12",
+              "6ab6182600000000150117aa",
+              "6ac234ca000000001203f53e"
+            ],
+            "firstSeen": "2026-08-17",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】P1——票务规则解释与避坑属「12306 规则复杂 × 核心用户高感知 × 12306 做不好解释」的三重交集，且与学生票 Agent 共用规则语料，是本周期确定性最高、成本最低的差异化输入，维持 P1。\n【数据】证据 2 条，动量 stable，近 7 天 1 条 / 前 23 天 1 条，firstSeen 2026-08-17，streakDays 已跨阈值；样本覆盖学生票次数、亲子订票划算度、查票规则，均为可直接产品化的规则型问题。\n【为什么是现在】sprint28 #25「火车智能体 Agent 拓展学生票能力」已排期，票规 Agent 是其天然语料供给方，此刻补需求输入边际成本最低；12 月为寒假前学生与亲子出行决策期，规则解释需求集中爆发，窗口只有一次。",
+            "productImplication": "【建议动作】把信号整理成 3 类规则问答对（学生票次数与区间校验 / 亲子票种组合与划算度 / 查票与验票规则），作为 #25 学生票 Agent 与票规 Agent 的语料输入；落点在购票流程内的订前提示与智能问答，不做独立规则百科页。\n【验证】在 #25 灰度人群中观察「规则类问题转人工客服率」「购票流程中途放弃率」，两周对比一次，下降即验证有效。\n【边界】票务规则由铁路局制定，携程不能改规则、不能做变通解释；规则数据依赖 12306 接口返回，受接口能力与风控约束，产品形态限于「解释 + 提示 + 替代方案推荐」。",
+            "priority": "P1",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "AI Agent 三条线（学生票 Agent，sprint28 #25）",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "th:cabin_uncivilized_behavior",
+            "theme": "车厢不文明行为曝光",
+            "category": "theme",
+            "evidenceCount": 0,
+            "momentum": "stable",
+            "momentumDelta": "信号笔记 近7天0 vs 前23天0",
+            "sampleNoteIds": [
+              "6acf111b000000000b0054e3",
+              "6acf9d26000000000200fab4",
+              "6acedccf000000001500202e",
+              "6aceddfa000000000a026b7f",
+              "6abce9b9000000000a025897"
+            ],
+            "firstSeen": "2026-10-16",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——车厢不文明行为属公共秩序类社会话题，处置权在铁路公安与 12306，携程既无干预权限也无差异化产品落点，只能停留在内容/提示层，不足以支撑排期。\n【数据】证据 1 条，动量 new，近 7 天 1 条 / 前 23 天 0 条，firstSeen 2026-10-16，streakDays 不足 3，样本为官方通报类事件（脱裤排便、静音车厢打牌），属围观型传播而非用户痛点吐槽。\n【为什么是现在】本周周报未提供 12306 或同程在车厢秩序管理上的新增动作，无窗口压力；信号与 sprint28 的抢票、省钱票、NPS、Agent 四条主线均无交集，此刻投入产出比最低。",
+            "productImplication": "【建议动作】不做产品动作。若后续要接，唯一可行落点是购票页/订单页的「静音车厢选择提示 + 乘车文明公约」轻文案位，挂靠 B1 选座能力（partial），且需等选座代售点约束解除后再评估。\n【验证】不设指标——当前不进入验证流程。若未来升级，验证口径为「静音车厢选择点击率」与「车厢纠纷类客服工单量」，两周对比。\n【边界】车厢秩序处置权归铁路公安与 12306，携程不能做举报、拉黑、座位强制调换类功能；静音车厢选择受线下代售点出票能力约束，非纯产品可解，涉及即降级。",
+            "priority": "Observing",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "无",
+            "valueUse": "V2",
+            "streakDays": 0
+          },
+          {
+            "key": "th:railway_safety_and_incident",
+            "theme": "列车安全事件与应急科普",
+            "category": "theme",
+            "evidenceCount": 4,
+            "momentum": "fading",
+            "momentumDelta": "信号笔记 近7天1 vs 前23天3",
+            "sampleNoteIds": [
+              "6b0509a90000000022038d7b",
+              "douyin:7712049562432671019",
+              "douyin:7712332497668803840",
+              "6ab4edd20000000012038513",
+              "6b0bb7d6000000001c033eec"
+            ],
+            "firstSeen": "2026-10-16",
+            "lastSeen": "2026-12-06",
+            "why": "【判断】Observing——动量 fading，列车安全事件与应急科普有传播力但无产品落点，属长期社会话题而非新增爆点，维持观察不排期；与昨日判断一致，无变化理由。\n【数据】证据 4 条，动量 fading，近 7 天 1 条 / 前 23 天 3 条，firstSeen 2026-10-16，streakDays=0；样本均为列车长救人、拦停冲轨乘客等媒体型事件，非用户出行决策相关反馈。\n【为什么是现在】12306 与同程本周无安全类功能或政策发布，无窗口变化；sprint28 的 NPS、抢票、省钱票、Agent 四条主线均不承接安全科普，且安全事件处置非携程可干预范围，无时效性压力。",
+            "productImplication": "【建议动作】不做产品动作。若未来需承接，唯一可行落点是订单完成页/行程页的「乘车安全须知」内容位，挂靠 C1 内容能力（未打通），优先级低于高铁好物与目的地攻略等内容方向。\n【验证】不设指标——当前不进入验证流程。若未来升级，验证口径为「安全须知曝光点击率」与「安检/乘车类客服工单量」。\n【边界】列车安全事件处置与应急科普归铁路部门与 12306，携程不能做事件响应、救援信息发布类功能；涉及内容仅限静态科普，不得做事件跟进或舆论引导。",
+            "priority": "Observing",
+            "basedOnExistingCapability": true,
+            "roadmapAlignment": "无",
+            "valueUse": "V2",
+            "streakDays": 0
+          }
+        ]
       }
     ],
     "themes_registry": {
@@ -150660,15 +151370,15 @@
       "cabin_noise_and_children": {
         "firstSeen": "2026-08-17",
         "theme": "车厢噪音与带娃冲突",
-        "description": "乘客开免提通话1小时、综艺明星硬核平息噪音、带娃被区别对待等，噪音与带娃场景冲突频繁引发讨论。",
-        "lastSeen": "2026-12-05",
-        "heat": 0,
+        "description": "外放电话、静音车厢打牌、带娃噪音等引发乘客冲突，12306新增“不分配静音车厢”选项与带娃区别对待讨论。",
+        "lastSeen": "2026-12-06",
+        "heat": 3,
         "relations": [
           {
             "toThemeKey": "cabin_uncivilized_behavior",
             "toThemeName": "车厢不文明行为曝光",
-            "desc": "外放噪音常被归入不文明曝光，两者共享同一批吐槽笔记",
-            "implication": "购票时可视化静音车厢剩余量，引导噪音敏感用户优先选购"
+            "desc": "外放电话与静音车厢打牌是噪音类不文明行为的高频曝光场景",
+            "implication": "静音车厢增加行为提示与一键反馈举报入口"
           }
         ]
       },
@@ -150720,15 +151430,15 @@
       "railway_rules_and_hacks": {
         "firstSeen": "2026-08-17",
         "theme": "票务规则与出行避坑",
-        "description": "学生票次数用尽仍可购低价票、儿童票省钱订法、查票讲究、找车厢与地标技巧、晚点能否追回等实用知识科普。",
-        "lastSeen": "2026-12-05",
-        "heat": 2,
+        "description": "学生票次数用完仍可购低价票、带娃购票省钱、换乘与落物找回、高铁晚点加速追回等规则科普与避坑攻略。",
+        "lastSeen": "2026-12-06",
+        "heat": 3,
         "relations": [
           {
             "toThemeKey": "railway_youth_first_trip_guide",
             "toThemeName": "学生首乘高铁教学指南",
-            "desc": "学生票规则与首乘流程同属学生出行信息差刚需，内容强相关",
-            "implication": "可做学生专属出行攻略聚合页，覆盖购票到乘车全链路"
+            "desc": "学生票规则科普与首乘流程教学面向同一学生群体，可合并内容运营",
+            "implication": "学生专区内聚合票务规则与首乘教程入口"
           }
         ]
       },
@@ -150810,45 +151520,45 @@
       "female_safety_and_space": {
         "firstSeen": "2026-09-30",
         "theme": "女性专属与出行安全",
-        "description": "绿皮车推出女性专属包房、女性乘客遭遇二手烟/骚扰后维权起诉，反映女性对列车私密空间和安全环境的强烈诉求。",
-        "lastSeen": "2026-12-05",
+        "description": "绿皮车女性专属包房、卧铺女性车厢等话题引发支持，用户关注女性在列车上的私密空间与安全感。",
+        "lastSeen": "2026-12-06",
         "heat": 0,
         "relations": [
           {
-            "toThemeKey": "railway_smoking_and_safety",
-            "toThemeName": "吸烟风险与禁烟争议",
-            "desc": "女性乘客因站台二手烟受害进而起诉高铁站，安全诉求与禁烟争议直接叠加",
-            "implication": "可在App内提供吸烟区位置提示与一键投诉入口，降低女性出行顾虑"
+            "toThemeKey": "railway_accessible_and_service",
+            "toThemeName": "无障碍与服务吐槽",
+            "desc": "女性专属包房是服务细分需求，需在12306预约入口清晰呈现",
+            "implication": "购票页增加女性包厢偏好选项并说明预约规则"
           }
         ]
       },
       "cabin_uncivilized_behavior": {
         "firstSeen": "2026-10-16",
         "theme": "车厢不文明行为曝光",
-        "description": "免提打电话怼劝阻、静音车厢打牌、座位旁排便、尿湿他人鞋等，乘客热衷曝光低素质行为并呼吁管理。",
-        "lastSeen": "2026-12-05",
-        "heat": 1,
+        "description": "脱裤排便、尿湿他人鞋、开免提电话、外放噪音等不文明行为被拍摄曝光并引发12306回应与舆论讨论。",
+        "lastSeen": "2026-12-06",
+        "heat": 0,
         "relations": [
           {
-            "toThemeKey": "cabin_noise_and_children",
-            "toThemeName": "车厢噪音与带娃冲突",
-            "desc": "噪音纠纷是低素质曝光中的最大子类，免提通话与吵闹常被并列吐槽",
-            "implication": "静音车厢预订时可强提示行为规范并支持实时举报"
+            "toThemeKey": "railway_safety_and_incident",
+            "toThemeName": "列车安全事件与应急科普",
+            "desc": "极端不文明行为升级为卫生安全事件，需应急响应流程支撑",
+            "implication": "车厢设一键呼叫乘务并记录事件工单"
           }
         ]
       },
       "railway_safety_and_incident": {
         "firstSeen": "2026-10-16",
         "theme": "列车安全事件与应急科普",
-        "description": "男子冲向进站高铁被列车长拦下、保命暗语科普、高速抛锚折返退订纠纷等，安全事件与应急知识传播热度高。",
-        "lastSeen": "2026-12-05",
+        "description": "列车长拦下冲向进站高铁的男子、高铁保命暗语演绎、行李箱滴水等安全事件与应急知识传播。",
+        "lastSeen": "2026-12-06",
         "heat": 4,
         "relations": [
           {
             "toThemeKey": "railway_rules_and_hacks",
             "toThemeName": "票务规则与出行避坑",
-            "desc": "折返退订纠纷同属出行避坑，安全事件常演化为退改规则科普",
-            "implication": "异常情况下推送退改签自动指引，减少纠纷投诉"
+            "desc": "安全应急科普与出行避坑同属知识类内容，可统一为乘车须知栏目",
+            "implication": "App乘车须知页聚合安全与规则科普短视频"
           }
         ]
       },
@@ -150876,15 +151586,15 @@
       "railway_smoking_and_safety": {
         "firstSeen": "2026-11-19",
         "theme": "吸烟风险与禁烟争议",
-        "description": "普速卧铺整夜烟雾、站台灭烟柱变吸烟点、外籍乘客车厢门口吸烟等，二手烟问题突出且劝阻无效，乘客被迫诉讼维权。",
-        "lastSeen": "2026-12-05",
-        "heat": 2,
+        "description": "普速卧铺二手烟、高铁站台吸烟、外籍乘客车厢门口吸烟等引发健康投诉与诉讼，禁烟标识与灭烟点矛盾突出。",
+        "lastSeen": "2026-12-06",
+        "heat": 3,
         "relations": [
           {
             "toThemeKey": "cabin_uncivilized_behavior",
             "toThemeName": "车厢不文明行为曝光",
-            "desc": "吸烟属高频不文明行为，常与噪音脱裤等一同被曝光吐槽",
-            "implication": "可做不文明行为一键举报聚合页，按类型快速分流处理"
+            "desc": "吸烟属不文明行为子类，站台灭烟点设置在禁烟标识旁加剧争议",
+            "implication": "站台设吸烟区隔离并标注距离，App提示全程禁烟"
           }
         ]
       }
